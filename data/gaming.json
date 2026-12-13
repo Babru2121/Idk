@@ -1,0 +1,33 @@
+{
+  "category": "gaming",
+  "updatedAt": "Starter pack (waiting for first hourly Gemini run)",
+  "updates": [
+    {
+      "title": "Reflex Warm-Up: 300ms Threshold",
+      "tag": "Aim Drill",
+      "difficulty": "Medium",
+      "summary": "Track smaller targets without over-flicking by keeping your cursor near the center between clicks.",
+      "interactiveTip": "Try hitting 18+ targets in the 20s Reflex Trainer above."
+    },
+    {
+      "title": "Chunking Strategy for Pattern Grids",
+      "tag": "Memory",
+      "difficulty": "Hard",
+      "summary": "Group lit cells into 2x2 shapes or L-shapes rather than memorizing coordinates one by one.",
+      "interactiveTip": "Reach Level 5 in the Memory Pattern Matrix."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which frame rate gives roughly 8.33 ms between frames?",
+      "options": [
+        "60 FPS",
+        "120 FPS",
+        "144 FPS",
+        "30 FPS"
+      ],
+      "answerIndex": 1,
+      "explanation": "1000 ms / 120 frames = 8.33 ms per frame."
+    }
+  ]
+}

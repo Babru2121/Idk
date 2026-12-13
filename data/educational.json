@@ -1,0 +1,26 @@
+{
+  "category": "educational",
+  "updatedAt": "Starter pack (waiting for first hourly Gemini run)",
+  "updates": [
+    {
+      "title": "Why 45\u00b0 Maximizes Flat-Ground Range",
+      "tag": "Physics",
+      "difficulty": "Intro",
+      "summary": "In ideal projectile motion without air resistance, 45\u00b0 balances horizontal speed and hang time.",
+      "interactiveTip": "Compare 30\u00b0, 45\u00b0, and 60\u00b0 at 60 m/s in the simulator."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Ignoring air resistance, which launch angle gives the longest horizontal range on level ground?",
+      "options": [
+        "30\u00b0",
+        "45\u00b0",
+        "60\u00b0",
+        "75\u00b0"
+      ],
+      "answerIndex": 1,
+      "explanation": "sin(2\u03b8) peaks at \u03b8 = 45\u00b0."
+    }
+  ]
+}

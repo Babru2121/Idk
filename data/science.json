@@ -1,0 +1,26 @@
+{
+  "category": "science",
+  "updatedAt": "Starter pack (waiting for first hourly Gemini run)",
+  "updates": [
+    {
+      "title": "Kepler's Third Law in Action",
+      "tag": "Astrophysics",
+      "difficulty": "Medium",
+      "summary": "Planets closer to a star orbit much faster than outer planets because gravitational pull and orbital speed drop with distance.",
+      "interactiveTip": "Watch the inner vs. outer ring speeds in the Orbital Simulator."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "As a planet's orbital radius increases, what happens to its orbital speed?",
+      "options": [
+        "It increases",
+        "It stays constant",
+        "It decreases",
+        "It reverses"
+      ],
+      "answerIndex": 2,
+      "explanation": "Greater orbital distance means weaker gravity and slower orbital velocity."
+    }
+  ]
+}

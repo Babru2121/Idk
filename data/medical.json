@@ -1,0 +1,26 @@
+{
+  "category": "medical",
+  "updatedAt": "Starter pack (waiting for first hourly Gemini run)",
+  "updates": [
+    {
+      "title": "Understanding Heart-Rate Reserve (Karvonen)",
+      "tag": "Physiology",
+      "difficulty": "Intro",
+      "summary": "The Karvonen method factors in your resting heart rate to estimate personalized aerobic training zones.",
+      "interactiveTip": "Compare your Zone 2 range with resting HR 55 vs. 75."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which blood vessels carry oxygenated blood away from the heart to the body?",
+      "options": [
+        "Veins",
+        "Arteries",
+        "Capillaries only",
+        "Lymphatics"
+      ],
+      "answerIndex": 1,
+      "explanation": "Systemic arteries (starting with the aorta) carry oxygenated blood away from the heart."
+    }
+  ]
+}

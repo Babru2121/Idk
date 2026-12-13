@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Educational — Gemini Auto-Site</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Gemini Auto-Site</a>
+    <nav><a href="index.html" class="">Hub</a>
+<a href="gaming.html" class="">Gaming</a>
+<a href="educational.html" class="active">Educational</a>
+<a href="medical.html" class="">Medical</a>
+<a href="science.html" class="">Science</a></nav>
+  </div>
+</header>
+
+  <main>
+    <section class="hero">
+      <h1>Educational Lab</h1>
+      <p id="edu-subtitle">Interactive physics &amp; math simulators paired with hourly Gemini study packs.</p>
+    </section>
+
+    <section class="grid" style="margin-bottom:1.5rem;">
+      <div class="card">
+        <h2>Projectile Motion Simulator</h2>
+        <div class="controls">
+          <label>Angle (<span id="ang-val">45</span>°)
+            <input type="range" id="proj-angle" min="10" max="85" value="45" />
+          </label>
+          <label>Speed (<span id="spd-val">55</span> m/s)
+            <input type="range" id="proj-speed" min="15" max="90" value="55" />
+          </label>
+          <button class="btn" id="proj-launch">Launch</button>
+        </div>
+        <canvas id="proj-canvas" width="460" height="220"></canvas>
+        <div class="stat-bar" id="proj-stats">Adjust angle &amp; speed, then click Launch.</div>
+      </div>
+
+      <div class="card">
+        <h2>Live Math Function Plotter</h2>
+        <div class="controls">
+          <label>Function y =
+            <select id="fn-select">
+              <option value="sin">sin(x) * 2</option>
+              <option value="quad">0.2 * x^2 - 2</option>
+              <option value="cubic">0.05 * x^3</option>
+              <option value="wave">sin(x) + cos(2x)</option>
+            </select>
+          </label>
+          <label>Zoom
+            <input type="range" id="fn-zoom" min="15" max="50" value="28" />
+          </label>
+        </div>
+        <canvas id="fn-canvas" width="460" height="220"></canvas>
+      </div>
+
+      <div class="card" id="edu-quiz">
+        <h2>Hourly Study Quiz</h2>
+        <p class="muted">Loading quiz...</p>
+      </div>
+    </section>
+
+    <h2 style="margin-bottom:0.85rem;">Hourly Gemini Study Modules</h2>
+    <section class="grid" id="edu-updates"></section>
+  </main>
+  
+<footer>
+  Powered by GitHub Actions + Gemini API hourly updates. Automated validation checks run before every deploy.
+</footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+    (() => {
+      const canvas = document.getElementById('proj-canvas');
+      const ctx = canvas.getContext('2d');
+      const angIn = document.getElementById('proj-angle');
+      const spdIn = document.getElementById('proj-speed');
+      const stats = document.getElementById('proj-stats');
+      let anim = null;
+
+      angIn.oninput = () => document.getElementById('ang-val').textContent = angIn.value;
+      spdIn.oninput = () => document.getElementById('spd-val').textContent = spdIn.value;
+
+      function drawBase() {
+        ctx.fillStyle = '#070b14';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.strokeStyle = '#2a3652';
+        ctx.beginPath();
+        ctx.moveTo(0, canvas.height - 20);
+        ctx.lineTo(canvas.width, canvas.height - 20);
+        ctx.stroke();
+      }
+
+      document.getElementById('proj-launch').onclick = () => {
+        cancelAnimationFrame(anim);
+        const rad = (Number(angIn.value) * Math.PI) / 180;
+        const v = Number(spdIn.value);
+        const g = 9.81;
+        const vx = v * Math.cos(rad);
+        const vy = v * Math.sin(rad);
+        const totalT = (2 * vy) / g;
+        const range = vx * totalT;
+        const maxH = (vy * vy) / (2 * g);
+        const scale = Math.min((canvas.width - 40) / Math.max(range, 100), (canvas.height - 40) / Math.max(maxH, 40));
+        let t = 0;
+        const pts = [];
+
+        stats.textContent = `Max Height: ${maxH.toFixed(1)} m | Range: ${range.toFixed(1)} m | Flight: ${totalT.toFixed(2)} s`;
+
+        function step() {
+          drawBase();
+          const x = vx * t;
+          const y = vy * t - 0.5 * g * t * t;
+          if (y >= 0) pts.push({ x: 20 + x * scale, y: canvas.height - 20 - y * scale });
+          ctx.strokeStyle = '#38bdf8';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          pts.forEach((p, i) => i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y));
+          ctx.stroke();
+          if (pts.length) {
+            const last = pts[pts.length - 1];
+            ctx.fillStyle = '#34d399';
+            ctx.beginPath();
+            ctx.arc(last.x, last.y, 5, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          t += 0.05;
+          if (t <= totalT + 0.05) anim = requestAnimationFrame(step);
+        }
+        step();
+      };
+      drawBase();
+    })();
+
+    (() => {
+      const canvas = document.getElementById('fn-canvas');
+      const ctx = canvas.getContext('2d');
+      const sel = document.getElementById('fn-select');
+      const zoom = document.getElementById('fn-zoom');
+
+      function plot() {
+        const s = Number(zoom.value);
+        const w = canvas.width, h = canvas.height;
+        ctx.fillStyle = '#070b14';
+        ctx.fillRect(0, 0, w, h);
+        ctx.strokeStyle = '#2a3652';
+        ctx.beginPath();
+        ctx.moveTo(0, h / 2); ctx.lineTo(w, h / 2);
+        ctx.moveTo(w / 2, 0); ctx.lineTo(w / 2, h);
+        ctx.stroke();
+
+        ctx.strokeStyle = '#818cf8';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        for (let px = 0; px <= w; px++) {
+          const x = (px - w / 2) / s;
+          let y = 0;
+          if (sel.value === 'sin') y = Math.sin(x) * 2;
+          else if (sel.value === 'quad') y = 0.2 * x * x - 2;
+          else if (sel.value === 'cubic') y = 0.05 * x * x * x;
+          else y = Math.sin(x) + Math.cos(2 * x);
+          const py = h / 2 - y * s;
+          if (px === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+      }
+      sel.onchange = plot;
+      zoom.oninput = plot;
+      plot();
+    })();
+
+    loadCategoryData('educational').then(data => {
+      if (!data) return;
+      if (data.updatedAt) {
+        document.getElementById('edu-subtitle').textContent = `Last updated by Gemini: ${data.updatedAt}`;
+      }
+      renderHourlyUpdates('edu-updates', data.updates);
+      renderQuizWidget('edu-quiz', data.quiz);
+    });
+  </script>
+</body>
+</html>

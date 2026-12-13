@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical — Gemini Auto-Site</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Gemini Auto-Site</a>
+    <nav><a href="index.html" class="">Hub</a>
+<a href="gaming.html" class="">Gaming</a>
+<a href="educational.html" class="">Educational</a>
+<a href="medical.html" class="active">Medical</a>
+<a href="science.html" class="">Science</a></nav>
+  </div>
+</header>
+
+  <main>
+    <div class="notice">
+      <strong>Educational Disclaimer:</strong> Tools and quizzes on this page are for general health education only and are not medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+    </div>
+
+    <section class="hero">
+      <h1>Medical &amp; Health Explorer</h1>
+      <p id="med-subtitle">Interactive physiology calculators and hourly Gemini-generated anatomy &amp; health study cards.</p>
+    </section>
+
+    <section class="grid" style="margin-bottom:1.5rem;">
+      <div class="card">
+        <h2>Heart-Rate Training Zone Calculator</h2>
+        <div class="controls">
+          <label>Age (years)
+            <input type="number" id="hr-age" min="10" max="100" value="28" />
+          </label>
+          <label>Resting HR (bpm)
+            <input type="number" id="hr-rest" min="35" max="120" value="65" />
+          </label>
+          <button class="btn" id="hr-calc">Calculate Zones</button>
+        </div>
+        <div id="hr-output" class="muted">Enter your age and resting heart rate to view Karvonen training zones.</div>
+      </div>
+
+      <div class="card">
+        <h2>BMI &amp; Hydration Estimator</h2>
+        <div class="controls">
+          <label>Weight (kg)
+            <input type="number" id="bmi-w" min="25" max="250" value="70" />
+          </label>
+          <label>Height (cm)
+            <input type="number" id="bmi-h" min="100" max="230" value="175" />
+          </label>
+          <button class="btn" id="bmi-calc">Compute</button>
+        </div>
+        <div id="bmi-output" class="muted">Click Compute for educational BMI &amp; baseline daily fluid estimate.</div>
+      </div>
+
+      <div class="card" id="med-quiz">
+        <h2>Hourly Medical &amp; Anatomy Quiz</h2>
+        <p class="muted">Loading quiz...</p>
+      </div>
+    </section>
+
+    <h2 style="margin-bottom:0.85rem;">Hourly Gemini Medical Study Briefs</h2>
+    <section class="grid" id="med-updates"></section>
+  </main>
+  
+<footer>
+  Powered by GitHub Actions + Gemini API hourly updates. Automated validation checks run before every deploy.
+</footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+    document.getElementById('hr-calc').onclick = () => {
+      const age = Number(document.getElementById('hr-age').value) || 28;
+      const rest = Number(document.getElementById('hr-rest').value) || 65;
+      const maxHr = 220 - age;
+      const reserve = Math.max(maxHr - rest, 20);
+      const zone = (p1, p2) => `${Math.round(rest + reserve * p1)}–${Math.round(rest + reserve * p2)} bpm`;
+      document.getElementById('hr-output').innerHTML = `
+        <div class="stat-bar"><span>Est. Max HR: <strong>${maxHr} bpm</strong></span></div>
+        <ul style="margin:0.5rem 0 0;padding-left:1.2rem;">
+          <li>Zone 2 (Aerobic Base, 60–70%): <strong>${zone(0.6, 0.7)}</strong></li>
+          <li>Zone 3 (Tempo, 70–80%): <strong>${zone(0.7, 0.8)}</strong></li>
+          <li>Zone 4 (Threshold, 80–90%): <strong>${zone(0.8, 0.9)}</strong></li>
+        </ul>
+      `;
+    };
+
+    document.getElementById('bmi-calc').onclick = () => {
+      const w = Number(document.getElementById('bmi-w').value) || 70;
+      const h = (Number(document.getElementById('bmi-h').value) || 175) / 100;
+      const bmi = w / (h * h);
+      const waterL = (w * 0.033).toFixed(2);
+      let cat = 'Normal weight range';
+      if (bmi < 18.5) cat = 'Underweight range';
+      else if (bmi >= 25 && bmi < 30) cat = 'Overweight range';
+      else if (bmi >= 30) cat = 'Obesity range';
+      document.getElementById('bmi-output').innerHTML = `
+        <div class="stat-bar">
+          <span>BMI: <strong>${bmi.toFixed(1)}</strong> (${cat})</span>
+          <span>Baseline Fluid: <strong>${waterL} L/day</strong></span>
+        </div>
+      `;
+    };
+
+    loadCategoryData('medical').then(data => {
+      if (!data) return;
+      if (data.updatedAt) {
+        document.getElementById('med-subtitle').textContent = `Last updated by Gemini: ${data.updatedAt}`;
+      }
+      renderHourlyUpdates('med-updates', data.updates);
+      renderQuizWidget('med-quiz', data.quiz);
+    });
+  </script>
+</body>
+</html>

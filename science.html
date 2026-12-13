@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Science — Gemini Auto-Site</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Gemini Auto-Site</a>
+    <nav><a href="index.html" class="">Hub</a>
+<a href="gaming.html" class="">Gaming</a>
+<a href="educational.html" class="">Educational</a>
+<a href="medical.html" class="">Medical</a>
+<a href="science.html" class="active">Science</a></nav>
+  </div>
+</header>
+
+  <main>
+    <section class="hero">
+      <h1>Science &amp; Space Lab</h1>
+      <p id="sci-subtitle">Interactive orbital mechanics simulator and hourly Gemini science updates.</p>
+    </section>
+
+    <section class="grid" style="margin-bottom:1.5rem;">
+      <div class="card">
+        <h2>Orbital Mechanics Simulator</h2>
+        <div class="controls">
+          <label>Time Speed
+            <input type="range" id="orbit-speed" min="1" max="10" value="3" />
+          </label>
+          <button class="btn btn-secondary" id="orbit-toggle">Pause</button>
+        </div>
+        <canvas id="orbit-canvas" width="460" height="250"></canvas>
+      </div>
+
+      <div class="card" id="sci-quiz">
+        <h2>Hourly Science Quiz</h2>
+        <p class="muted">Loading quiz...</p>
+      </div>
+    </section>
+
+    <h2 style="margin-bottom:0.85rem;">Hourly Gemini Science Briefs</h2>
+    <section class="grid" id="sci-updates"></section>
+  </main>
+  
+<footer>
+  Powered by GitHub Actions + Gemini API hourly updates. Automated validation checks run before every deploy.
+</footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+    (() => {
+      const canvas = document.getElementById('orbit-canvas');
+      const ctx = canvas.getContext('2d');
+      const speedIn = document.getElementById('orbit-speed');
+      const toggleBtn = document.getElementById('orbit-toggle');
+      let paused = false, t = 0;
+
+      const bodies = [
+        { r: 38, size: 4, color: '#94a3b8', speed: 0.045 },
+        { r: 64, size: 6, color: '#38bdf8', speed: 0.028 },
+        { r: 92, size: 5, color: '#f87171', speed: 0.019 },
+        { r: 120, size: 9, color: '#fbbf24', speed: 0.011 },
+      ];
+
+      toggleBtn.onclick = () => {
+        paused = !paused;
+        toggleBtn.textContent = paused ? 'Resume' : 'Pause';
+      };
+
+      function frame() {
+        const cx = canvas.width / 2, cy = canvas.height / 2;
+        ctx.fillStyle = '#070b14';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, 14, 0, Math.PI * 2);
+        ctx.fillStyle = '#fde047';
+        ctx.fill();
+
+        const mult = Number(speedIn.value) * 0.4;
+        bodies.forEach(b => {
+          ctx.beginPath();
+          ctx.arc(cx, cy, b.r, 0, Math.PI * 2);
+          ctx.strokeStyle = '#1e293b';
+          ctx.stroke();
+
+          const x = cx + Math.cos(t * b.speed) * b.r;
+          const y = cy + Math.sin(t * b.speed) * b.r;
+          ctx.beginPath();
+          ctx.arc(x, y, b.size, 0, Math.PI * 2);
+          ctx.fillStyle = b.color;
+          ctx.fill();
+        });
+
+        if (!paused) t += mult;
+        requestAnimationFrame(frame);
+      }
+      frame();
+    })();
+
+    loadCategoryData('science').then(data => {
+      if (!data) return;
+      if (data.updatedAt) {
+        document.getElementById('sci-subtitle').textContent = `Last updated by Gemini: ${data.updatedAt}`;
+      }
+      renderHourlyUpdates('sci-updates', data.updates);
+      renderQuizWidget('sci-quiz', data.quiz);
+    });
+  </script>
+</body>
+</html>

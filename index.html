@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemini Auto-Site Hub</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Gemini Auto-Site</a>
+    <nav><a href="index.html" class="active">Hub</a>
+<a href="gaming.html" class="">Gaming</a>
+<a href="educational.html" class="">Educational</a>
+<a href="medical.html" class="">Medical</a>
+<a href="science.html" class="">Science</a></nav>
+  </div>
+</header>
+
+  <main>
+    <section class="hero">
+      <h1>Autonomous Multi-Page Interactive Hub</h1>
+      <p>Every hour, GitHub Actions calls Gemini using your environment secret, validates the output for errors, and updates these category pages automatically.</p>
+      <div class="stat-bar" style="margin-top:1rem;" id="hub-status">
+        <span>Loading system status...</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <span class="badge">Interactive Arena</span>
+        <h2>Gaming</h2>
+        <p class="muted">Canvas aim trainer, memory pattern matrix, and hourly AI-generated gaming challenges.</p>
+        <a class="btn" href="gaming.html" style="text-align:center;text-decoration:none;">Open Gaming</a>
+      </div>
+      <div class="card">
+        <span class="badge">Simulations &amp; Quizzes</span>
+        <h2>Educational</h2>
+        <p class="muted">Physics projectile simulator, live math function plotter, and hourly study packs.</p>
+        <a class="btn" href="educational.html" style="text-align:center;text-decoration:none;">Open Educational</a>
+      </div>
+      <div class="card">
+        <span class="badge">Health Explorers</span>
+        <h2>Medical</h2>
+        <p class="muted">Heart-rate zone &amp; BMI calculator, anatomy case quizzes, and educational health cards.</p>
+        <a class="btn" href="medical.html" style="text-align:center;text-decoration:none;">Open Medical</a>
+      </div>
+      <div class="card">
+        <span class="badge">Space &amp; Physics</span>
+        <h2>Science</h2>
+        <p class="muted">Interactive orbital mechanics simulator and hourly science discovery briefs.</p>
+        <a class="btn" href="science.html" style="text-align:center;text-decoration:none;">Open Science</a>
+      </div>
+    </section>
+  </main>
+  
+<footer>
+  Powered by GitHub Actions + Gemini API hourly updates. Automated validation checks run before every deploy.
+</footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+    loadStatus().then(s => {
+      const el = document.getElementById('hub-status');
+      if (!s) { el.textContent = 'Status: Ready (waiting for first hourly GitHub Action run)'; return; }
+      el.innerHTML = `
+        <span><strong>Last Update:</strong> ${escapeHtml(s.lastUpdated || 'N/A')}</span>
+        <span><strong>Last Category:</strong> ${escapeHtml(s.lastCategory || 'N/A')}</span>
+        <span><strong>Health Check:</strong> ${escapeHtml(s.health || 'OK')}</span>
+        <span><strong>Total Auto-Updates:</strong> ${escapeHtml(s.totalUpdates ?? 0)}</span>
+      `;
+    });
+  </script>
+</body>
+</html>

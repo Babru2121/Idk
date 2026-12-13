@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming — Gemini Auto-Site</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-dot"></span>Gemini Auto-Site</a>
+    <nav><a href="index.html" class="">Hub</a>
+<a href="gaming.html" class="active">Gaming</a>
+<a href="educational.html" class="">Educational</a>
+<a href="medical.html" class="">Medical</a>
+<a href="science.html" class="">Science</a></nav>
+  </div>
+</header>
+
+  <main>
+    <section class="hero">
+      <h1>Gaming Arena</h1>
+      <p id="gaming-subtitle">Interactive mini-games paired with hourly Gemini-generated challenges and trivia.</p>
+    </section>
+
+    <section class="grid" style="margin-bottom:1.5rem;">
+      <div class="card">
+        <h2>Target Reflex Trainer</h2>
+        <div class="stat-bar">
+          <span>Score: <strong id="aim-score">0</strong></span>
+          <span>Time: <strong id="aim-time">20</strong>s</span>
+          <span>Accuracy: <strong id="aim-acc">100%</strong></span>
+        </div>
+        <canvas id="aim-canvas" width="460" height="240"></canvas>
+        <div class="controls">
+          <button class="btn" id="aim-start">Start 20s Round</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Memory Pattern Matrix</h2>
+        <div class="stat-bar">
+          <span>Level: <strong id="mem-level">1</strong></span>
+          <span>Status: <strong id="mem-status">Press Start</strong></span>
+        </div>
+        <div class="matrix-grid" id="mem-grid"></div>
+        <div class="controls">
+          <button class="btn" id="mem-start">Start Pattern</button>
+        </div>
+      </div>
+
+      <div class="card" id="gaming-quiz">
+        <h2>Hourly Gaming Quiz</h2>
+        <p class="muted">Loading quiz...</p>
+      </div>
+    </section>
+
+    <h2 style="margin-bottom:0.85rem;">Hourly Gemini Gaming Drops</h2>
+    <section class="grid" id="gaming-updates"></section>
+  </main>
+  
+<footer>
+  Powered by GitHub Actions + Gemini API hourly updates. Automated validation checks run before every deploy.
+</footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+    (() => {
+      const canvas = document.getElementById('aim-canvas');
+      const ctx = canvas.getContext('2d');
+      let score = 0, shots = 0, hits = 0, timeLeft = 20, running = false, timer = null;
+      let target = { x: 230, y: 120, r: 22 };
+
+      function spawn() {
+        target.r = 16 + Math.random() * 14;
+        target.x = target.r + Math.random() * (canvas.width - target.r * 2);
+        target.y = target.r + Math.random() * (canvas.height - target.r * 2);
+      }
+
+      function draw() {
+        ctx.fillStyle = '#070b14';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        if (!running) {
+          ctx.fillStyle = '#93a4c3';
+          ctx.font = '15px system-ui';
+          ctx.fillText('Click Start to play', 160, 125);
+          return;
+        }
+        ctx.beginPath();
+        ctx.arc(target.x, target.y, target.r, 0, Math.PI * 2);
+        ctx.fillStyle = '#38bdf8';
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(target.x, target.y, target.r * 0.45, 0, Math.PI * 2);
+        ctx.fillStyle = '#0b0f19';
+        ctx.fill();
+      }
+
+      canvas.addEventListener('click', (e) => {
+        if (!running) return;
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        const x = (e.clientX - rect.left) * scaleX;
+        const y = (e.clientY - rect.top) * scaleY;
+        shots++;
+        const d = Math.hypot(x - target.x, y - target.y);
+        if (d <= target.r) {
+          hits++;
+          score += Math.round(35 - target.r);
+          spawn();
+        }
+        document.getElementById('aim-score').textContent = score;
+        document.getElementById('aim-acc').textContent = shots ? Math.round((hits / shots) * 100) + '%' : '100%';
+        draw();
+      });
+
+      document.getElementById('aim-start').onclick = () => {
+        clearInterval(timer);
+        score = 0; shots = 0; hits = 0; timeLeft = 20; running = true;
+        document.getElementById('aim-score').textContent = '0';
+        document.getElementById('aim-acc').textContent = '100%';
+        document.getElementById('aim-time').textContent = timeLeft;
+        spawn(); draw();
+        timer = setInterval(() => {
+          timeLeft--;
+          document.getElementById('aim-time').textContent = timeLeft;
+          if (timeLeft <= 0) {
+            clearInterval(timer);
+            running = false;
+            draw();
+          }
+        }, 1000);
+      };
+      draw();
+    })();
+
+    (() => {
+      const grid = document.getElementById('mem-grid');
+      const statusEl = document.getElementById('mem-status');
+      const levelEl = document.getElementById('mem-level');
+      let level = 1, pattern = [], picks = new Set(), accepting = false;
+
+      for (let i = 0; i < 16; i++) {
+        const cell = document.createElement('button');
+        cell.className = 'matrix-cell';
+        cell.dataset.idx = i;
+        cell.onclick = () => {
+          if (!accepting || picks.has(i)) return;
+          if (pattern.includes(i)) {
+            picks.add(i);
+            cell.classList.add('hit');
+            if (picks.size === pattern.length) {
+              accepting = false;
+              level++;
+              levelEl.textContent = level;
+              statusEl.textContent = 'Cleared! Press Start for next';
+            }
+          } else {
+            cell.classList.add('miss');
+            accepting = false;
+            level = 1;
+            levelEl.textContent = level;
+            statusEl.textContent = 'Missed! Try again';
+          }
+        };
+        grid.appendChild(cell);
+      }
+
+      document.getElementById('mem-start').onclick = () => {
+        const cells = [...grid.children];
+        cells.forEach(c => c.className = 'matrix-cell');
+        picks.clear();
+        const count = Math.min(2 + level, 10);
+        const pool = [...Array(16).keys()].sort(() => Math.random() - 0.5);
+        pattern = pool.slice(0, count);
+        accepting = false;
+        statusEl.textContent = 'Memorize...';
+        pattern.forEach(idx => cells[idx].classList.add('lit'));
+        setTimeout(() => {
+          cells.forEach(c => c.classList.remove('lit'));
+          accepting = true;
+          statusEl.textContent = `Pick ${count} tiles`;
+        }, 1100);
+      };
+    })();
+
+    loadCategoryData('gaming').then(data => {
+      if (!data) return;
+      if (data.updatedAt) {
+        document.getElementById('gaming-subtitle').textContent = `Last updated by Gemini: ${data.updatedAt}`;
+      }
+      renderHourlyUpdates('gaming-updates', data.updates);
+      renderQuizWidget('gaming-quiz', data.quiz);
+    });
+  </script>
+</body>
+</html>
