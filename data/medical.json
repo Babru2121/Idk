@@ -2,61 +2,61 @@
   "updates": [
     {
       "title": "The Blood-Brain Barrier",
-      "tag": "Neuroanatomy",
+      "tag": "Neurobiology",
       "difficulty": "Intro",
-      "summary": "Tightly packed endothelial cells line brain capillaries to keep pathogens and toxins out while allowing essential nutrients in. This selective shield helps maintain a stable chemical environment so neurons can fire reliably.",
-      "interactiveTip": "Hover over the capillary diagram to test which molecules can cross into brain tissue."
+      "summary": "The blood-brain barrier is a highly selective border of tightly packed endothelial cells lining the brain's blood vessels. It protects delicate neural tissue from pathogens and toxins while allowing essential molecules like oxygen and glucose to pass through.",
+      "interactiveTip": "Zoom into the brain cross-section and test which molecules can cross the vessel wall."
     },
     {
-      "title": "Your Gut's Second Brain",
-      "tag": "Neuroscience",
+      "title": "Cardiac Conduction Pathway",
+      "tag": "Cardiology",
       "difficulty": "Medium",
-      "summary": "The enteric nervous system houses hundreds of millions of neurons embedded along the walls of the digestive tract. It coordinates digestion independently and exchanges constant signals with the central nervous system through the vagus nerve.",
-      "interactiveTip": "Toggle the vagus nerve slider to observe how stress signals shift digestive motility."
+      "summary": "Known as the heart's natural pacemaker, the sinoatrial node generates the electrical impulses that set your heartbeat. The signal pauses briefly at the atrioventricular node so the ventricles can fully fill with blood before contracting.",
+      "interactiveTip": "Adjust the heart rate slider to watch the electrical impulse travel down the Purkinje fibers."
     },
     {
-      "title": "The Bohr Effect Explained",
-      "tag": "Physiology",
+      "title": "Antibody Affinity Maturation",
+      "tag": "Immunology",
       "difficulty": "Hard",
-      "summary": "Active tissues release carbon dioxide and metabolic acids, which lowers the local blood pH. This increased acidity changes hemoglobin's structure so it unloads oxygen more readily where demand is highest.",
-      "interactiveTip": "Drag the pH control lower on the dissociation graph to watch the curve shift to the right."
+      "summary": "During an active immune response, B cells undergo somatic hypermutation inside lymph node germinal centers to refine their surface receptors. Clones that bind most tightly to an antigen are selectively spared, progressively strengthening antibody precision.",
+      "interactiveTip": "Launch the germinal center simulator to mutate B-cell receptors and select the strongest binders."
     }
   ],
   "quiz": [
     {
-      "question": "Which type of glial cell wraps end-feet around brain capillaries to help maintain the blood-brain barrier?",
+      "question": "Which structure serves as the heart's primary natural pacemaker by initiating each electrical beat?",
       "options": [
-        "Oligodendrocytes",
-        "Microglia",
-        "Astrocytes",
-        "Schwann cells"
-      ],
-      "answerIndex": 2,
-      "explanation": "Astrocytes surround cerebral capillaries with specialized end-feet to regulate barrier integrity and nutrient transport."
-    },
-    {
-      "question": "Which cranial nerve acts as the main bidirectional communication pathway between the brain and the enteric nervous system?",
-      "options": [
-        "Trigeminal nerve",
-        "Vagus nerve",
-        "Optic nerve",
-        "Glossopharyngeal nerve"
+        "Atrioventricular (AV) node",
+        "Sinoatrial (SA) node",
+        "Bundle of His",
+        "Purkinje fibers"
       ],
       "answerIndex": 1,
-      "explanation": "The vagus nerve carries both sensory feedback and parasympathetic motor signals between the brainstem and digestive organs."
+      "explanation": "The sinoatrial (SA) node in the right atrium automatically generates the electrical impulses that set the heart's baseline rhythm."
     },
     {
-      "question": "According to the Bohr effect, how does a drop in local tissue pH affect hemoglobin?",
+      "question": "Which primary energy source efficiently crosses the healthy blood-brain barrier via specialized transport proteins?",
       "options": [
-        "It decreases oxygen affinity so oxygen is released more easily",
-        "It increases oxygen affinity so oxygen stays tightly bound",
-        "It permanently converts hemoglobin into myoglobin",
-        "It prevents red blood cells from carrying carbon dioxide"
+        "Glucose",
+        "Large antibodies",
+        "Albumin",
+        "Red blood cells"
       ],
       "answerIndex": 0,
-      "explanation": "Lower pH increases hydrogen ions that stabilize hemoglobin's low-affinity state, promoting oxygen offloading to active tissues."
+      "explanation": "Specialized transporter proteins carry glucose across the blood-brain barrier to fuel the brain's continuous metabolic demand."
+    },
+    {
+      "question": "Where do activated B cells undergo somatic hypermutation to improve antibody binding strength?",
+      "options": [
+        "Thymic cortex",
+        "Bone marrow stroma",
+        "Lymph node germinal centers",
+        "Hepatic sinusoids"
+      ],
+      "answerIndex": 2,
+      "explanation": "Activated B cells rapidly divide and mutate their receptor genes inside germinal centers within lymph nodes and other secondary lymphoid organs."
     }
   ],
   "category": "medical",
-  "updatedAt": "2027-01-01T14:43:05.964Z"
+  "updatedAt": "2027-01-01T18:32:21.878Z"
 }
