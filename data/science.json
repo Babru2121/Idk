@@ -1,26 +1,62 @@
 {
-  "category": "science",
-  "updatedAt": "Starter pack (waiting for first hourly Gemini run)",
   "updates": [
     {
-      "title": "Kepler's Third Law in Action",
+      "title": "Why Neutron Stars Spin So Fast",
       "tag": "Astrophysics",
       "difficulty": "Medium",
-      "summary": "Planets closer to a star orbit much faster than outer planets because gravitational pull and orbital speed drop with distance.",
-      "interactiveTip": "Watch the inner vs. outer ring speeds in the Orbital Simulator."
+      "summary": "When a massive star collapses into a neutron star, its radius shrinks dramatically while preserving its angular momentum. Just like a figure skater pulling in their arms, this causes the newborn star to spin up to hundreds of times per second.",
+      "interactiveTip": "Compare Earth's rotation rate against a pulsar in the speed visualizer to see the scale difference."
+    },
+    {
+      "title": "Supercooled Water's Instant Freeze",
+      "tag": "Chemistry",
+      "difficulty": "Intro",
+      "summary": "Pure water chilled below 0°C in a smooth container can stay liquid because it lacks impurities to start crystal formation. A single tap or speck of dust provides a nucleation site that triggers rapid freezing throughout the liquid.",
+      "interactiveTip": "Trigger the nucleation button in the phase-change sandbox to watch crystallization spread across the container."
+    },
+    {
+      "title": "Quantum Tunneling Inside Enzymes",
+      "tag": "Biophysics",
+      "difficulty": "Hard",
+      "summary": "Certain enzymes accelerate chemical reactions by allowing protons and electrons to tunnel directly through energy barriers rather than climbing over them. This quantum effect helps explain how key biochemical reactions occur faster than classical models alone predict.",
+      "interactiveTip": "Adjust the barrier width slider in the wave simulation to observe how tunneling probability drops with distance."
     }
   ],
   "quiz": [
     {
-      "question": "As a planet's orbital radius increases, what happens to its orbital speed?",
+      "question": "Which physical law explains why a collapsing star spins much faster as it shrinks?",
       "options": [
-        "It increases",
-        "It stays constant",
-        "It decreases",
-        "It reverses"
+        "Conservation of thermal energy",
+        "Conservation of angular momentum",
+        "Conservation of electric charge",
+        "Conservation of volume"
+      ],
+      "answerIndex": 1,
+      "explanation": "As the star's radius decreases, its rotational speed increases to keep its total angular momentum constant."
+    },
+    {
+      "question": "What triggers rapid crystallization in a bottle of supercooled pure water?",
+      "options": [
+        "Exposing it to infrared light",
+        "Storing it in a vacuum chamber",
+        "A nucleation site such as dust or a sharp tap",
+        "Warming it slowly to room temperature"
       ],
       "answerIndex": 2,
-      "explanation": "Greater orbital distance means weaker gravity and slower orbital velocity."
+      "explanation": "Supercooled water needs a nucleation site or physical disturbance so molecules can begin locking into an ice lattice."
+    },
+    {
+      "question": "In which layer of Earth's atmosphere does nearly all weather occur?",
+      "options": [
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere",
+        "Troposphere"
+      ],
+      "answerIndex": 3,
+      "explanation": "The troposphere is the lowest atmospheric layer and holds most of Earth's water vapor, driving clouds and storms."
     }
-  ]
+  ],
+  "category": "science",
+  "updatedAt": "2027-01-01T11:37:20.153Z"
 }
