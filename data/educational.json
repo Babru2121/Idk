@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Why Red Blood Cells Lack a Nucleus",
-      "tag": "Human Biology",
+      "title": "Saturn's Icy Ring Illusion",
+      "tag": "Space Science",
       "difficulty": "Intro",
-      "summary": "Mature mammalian red blood cells shed their nucleus to maximize internal space for hemoglobin, the iron-rich protein that transports oxygen. Their flexible, biconcave shape also helps them squeeze smoothly through the body's narrowest capillaries.",
-      "interactiveTip": "Click the cell cross-section to compare oxygen capacity with and without a nucleus."
+      "summary": "From a distance, Saturn's rings look like flat, solid discs, yet they are actually composed of billions of separate chunks of water ice and rock. These orbiting fragments range in size from microscopic dust grains to boulders as large as a house.",
+      "interactiveTip": "Zoom into the planetary ring slider to compare particle sizes against everyday objects."
     },
     {
-      "title": "Superposition Inside a Qubit",
-      "tag": "Quantum Tech",
+      "title": "Brain Signal Insulation",
+      "tag": "Neurobiology",
       "difficulty": "Medium",
-      "summary": "Unlike classical bits that are strictly 0 or 1, a qubit can exist in a combination of both states simultaneously until it is measured. This property helps certain quantum algorithms evaluate complex patterns far more efficiently than standard circuits.",
-      "interactiveTip": "Drag the Bloch sphere slider to watch state probabilities shift in real time."
+      "summary": "Many human nerve fibers are wrapped in a fatty substance called myelin, which functions similarly to the plastic insulation on an electrical wire. It allows nerve impulses to jump between tiny gaps along the fiber, dramatically accelerating how fast signals travel.",
+      "interactiveTip": "Toggle the myelin switch in the neuron simulator to race two electrical signals."
     },
     {
-      "title": "The Physics of Tidal Locking",
-      "tag": "Astrophysics",
+      "title": "The Birthday Attack Paradox",
+      "tag": "Cryptography",
       "difficulty": "Hard",
-      "summary": "Earth's gravity stretches the Moon slightly along the Earth-Moon axis, generating tidal friction that gradually slowed the Moon's spin over millions of years. Eventually, its rotational period synchronized with its orbital period, keeping the same hemisphere facing Earth.",
-      "interactiveTip": "Adjust the gravity toggle in the orbit simulation to see how tidal drag stabilizes rotation."
+      "summary": "In a room of just 23 people, there is slightly over a 50% chance that two individuals share the exact same birthday. Cryptographers apply this same probability principle to evaluate how easily two different inputs might produce an identical hash value.",
+      "interactiveTip": "Add random profiles to the crowd generator until you trigger your first match."
     }
   ],
   "quiz": [
     {
-      "question": "Why do mature mammalian red blood cells lack a nucleus?",
+      "question": "What are Saturn's iconic rings primarily composed of?",
       "options": [
-        "To hold more hemoglobin and stay flexible",
-        "To produce antibodies faster",
-        "To divide rapidly in the bloodstream",
-        "To store extra calcium for bones"
-      ],
-      "answerIndex": 0,
-      "explanation": "Losing the nucleus creates extra room for oxygen-carrying hemoglobin and allows the cell to bend through tiny capillaries."
-    },
-    {
-      "question": "What happens when a qubit in superposition is measured?",
-      "options": [
-        "It doubles its storage capacity",
-        "It resolves into a definite 0 or 1 state",
-        "It splits into two classical wires",
-        "It stops responding to magnetic fields"
-      ],
-      "answerIndex": 1,
-      "explanation": "Measuring a qubit forces it out of superposition, yielding a single classical value of 0 or 1 based on its probabilities."
-    },
-    {
-      "question": "Why does the same side of the Moon always face Earth?",
-      "options": [
-        "The Moon never rotates on its axis",
-        "Solar wind pushes the far side away",
-        "Its rotational period matches its orbital period",
-        "Earth's atmosphere blocks the far side from turning"
+        "Solid bands of magnetized iron",
+        "Clouds of glowing plasma and neon",
+        "Billions of chunks of water ice and rock",
+        "Compressed sheets of liquid methane"
       ],
       "answerIndex": 2,
-      "explanation": "Tidal locking synchronized the Moon's rotation with its orbit, so one full spin takes the same time as one trip around Earth."
+      "explanation": "Saturn's rings consist of countless orbiting fragments of water ice and rock ranging from fine dust to large boulders."
+    },
+    {
+      "question": "What is the primary role of the myelin sheath surrounding many nerve fibers?",
+      "options": [
+        "To produce new red blood cells",
+        "To insulate the fiber and speed up electrical signals",
+        "To store long-term visual memories directly",
+        "To regulate blood pressure in the lungs"
+      ],
+      "answerIndex": 1,
+      "explanation": "Myelin insulates the nerve axon, enabling electrical impulses to leap between gaps and travel much more rapidly."
+    },
+    {
+      "question": "How many people need to be in a room for there to be a greater than 50% chance that two share a birthday?",
+      "options": [
+        "23",
+        "50",
+        "183",
+        "365"
+      ],
+      "answerIndex": 0,
+      "explanation": "Comparing every possible pair among 23 people produces 253 unique pairings, pushing the chance of a shared birthday just past 50%."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-01T05:40:47.851Z"
+  "updatedAt": "2027-01-01T05:49:45.843Z"
 }
