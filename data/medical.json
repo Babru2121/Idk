@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "The Blood-Brain Barrier",
-      "tag": "Neuroanatomy",
-      "difficulty": "Intro",
-      "summary": "The blood-brain barrier is a highly selective border of tightly packed endothelial cells that shields the central nervous system from toxins and pathogens. Essential nutrients like glucose and oxygen cross easily, while most large molecules and medications are blocked.",
-      "interactiveTip": "Zoom into the capillary cross-section to toggle astrocyte end-feet on and off."
-    },
-    {
-      "title": "Heart Pacemaker Cells",
+      "title": "The Heart's Natural Pacemaker",
       "tag": "Cardiology",
-      "difficulty": "Medium",
-      "summary": "The sinoatrial (SA) node generates electrical impulses spontaneously, setting the resting rhythm of the human heart at roughly 60 to 100 beats per minute. Signals pause briefly at the atrioventricular (AV) node so the atria can finish emptying blood into the ventricles.",
-      "interactiveTip": "Adjust the autonomic slider to watch how vagal tone slows the SA node firing rate."
+      "difficulty": "Intro",
+      "summary": "The sinoatrial (SA) node sits in the upper right atrium and generates electrical impulses that set a typical resting heart rate between 60 and 100 beats per minute. These signals pause briefly at the atrioventricular (AV) node so the atria can finish pumping blood before the ventricles contract.",
+      "interactiveTip": "Toggle the heart rate slider to compare resting sinus rhythm with brisk exercise pacing."
     },
     {
-      "title": "The Complement Cascade",
-      "tag": "Immunology",
+      "title": "Inside the Blood-Brain Barrier",
+      "tag": "Neurology",
+      "difficulty": "Medium",
+      "summary": "Tightly sealed endothelial cells line brain capillaries to form the blood-brain barrier, protecting neural tissue from fluctuating blood chemistry and circulating pathogens. Only small lipid-soluble molecules or nutrients with dedicated transport proteins cross easily into the central nervous system.",
+      "interactiveTip": "Drag sample molecules toward the capillary model to test which ones pass through."
+    },
+    {
+      "title": "How the RAAS Regulates Pressure",
+      "tag": "Nephrology",
       "difficulty": "Hard",
-      "summary": "More than 30 plasma proteins form the complement system, which tags microbes for clearance and recruits immune cells to sites of infection. When fully activated, these proteins assemble a membrane attack complex that punches pores directly into bacterial walls.",
-      "interactiveTip": "Trace the classical and alternative pathways to highlight where they converge at C3."
+      "summary": "When renal blood flow drops, the kidneys release renin to launch a cascade producing angiotensin II. This potent signaling peptide constricts arterioles and triggers aldosterone release to retain sodium and water, restoring systemic blood pressure.",
+      "interactiveTip": "Lower the renal perfusion dial and track how quickly angiotensin II levels rise."
     }
   ],
   "quiz": [
     {
-      "question": "Which glial cells wrap around brain capillaries to help maintain the blood-brain barrier?",
+      "question": "Which heart valve separates the left atrium from the left ventricle?",
       "options": [
-        "Schwann cells",
-        "Astrocytes",
-        "Microglia",
-        "Ependymal cells"
+        "Tricuspid valve",
+        "Mitral valve",
+        "Pulmonary valve",
+        "Aortic valve"
       ],
       "answerIndex": 1,
-      "explanation": "Astrocytes extend specialized end-feet around capillaries that support endothelial tight junctions and regulate nutrient transport."
+      "explanation": "The mitral (bicuspid) valve prevents blood from flowing back into the left atrium when the left ventricle contracts."
     },
     {
-      "question": "Which structure acts as the primary natural pacemaker of a healthy human heart?",
+      "question": "Which immune cells are directly responsible for secreting large quantities of antibodies?",
       "options": [
-        "Purkinje fibers",
-        "Bundle of His",
-        "Atrioventricular node",
-        "Sinoatrial node"
+        "Neutrophils",
+        "Eosinophils",
+        "Plasma cells",
+        "Platelets"
+      ],
+      "answerIndex": 2,
+      "explanation": "Activated B lymphocytes differentiate into plasma cells that mass-produce antibodies tailored to a specific antigen."
+    },
+    {
+      "question": "Which cellular organelle generates the majority of a cell's ATP through oxidative phosphorylation?",
+      "options": [
+        "Golgi apparatus",
+        "Lysosome",
+        "Peroxisome",
+        "Mitochondrion"
       ],
       "answerIndex": 3,
-      "explanation": "The sinoatrial node fires electrical impulses faster than other cardiac conduction tissues, establishing normal sinus rhythm."
-    },
-    {
-      "question": "What is the role of the membrane attack complex formed at the end of the complement cascade?",
-      "options": [
-        "Producing antibodies",
-        "Creating pores in target cell membranes",
-        "Transporting oxygen in plasma",
-        "Activating naive B cells"
-      ],
-      "answerIndex": 1,
-      "explanation": "The membrane attack complex embeds into a pathogen's lipid bilayer to form channels that disrupt ion balance and cause cell lysis."
+      "explanation": "The inner mitochondrial membrane houses the electron transport chain responsible for producing most cellular ATP."
     }
   ],
   "category": "medical",
-  "updatedAt": "2027-01-01T06:56:04.198Z"
+  "updatedAt": "2027-01-01T10:42:35.378Z"
 }
