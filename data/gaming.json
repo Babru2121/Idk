@@ -1,33 +1,62 @@
 {
-  "category": "gaming",
-  "updatedAt": "Starter pack (waiting for first hourly Gemini run)",
   "updates": [
     {
-      "title": "Reflex Warm-Up: 300ms Threshold",
-      "tag": "Aim Drill",
-      "difficulty": "Medium",
-      "summary": "Track smaller targets without over-flicking by keeping your cursor near the center between clicks.",
-      "interactiveTip": "Try hitting 18+ targets in the 20s Reflex Trainer above."
+      "title": "Coyote Time in Platformers",
+      "tag": "Game Design",
+      "difficulty": "Intro",
+      "summary": "Coyote time is a brief grace period that allows players to jump for a few frames after walking off a ledge. Named after cartoon characters hovering briefly before falling, it makes platformer controls feel responsive and fair.",
+      "interactiveTip": "Try stepping slightly past a platform edge in the jump demo before pressing jump."
     },
     {
-      "title": "Chunking Strategy for Pattern Grids",
-      "tag": "Memory",
+      "title": "Frame Rate vs. Tick Rate",
+      "tag": "Networking",
+      "difficulty": "Medium",
+      "summary": "Frame rate measures how many images your screen renders per second, while tick rate measures how often a game server updates its simulation state. Competitive shooters often rely on 64Hz or 128Hz servers to keep hit registration accurate and consistent.",
+      "interactiveTip": "Compare the movement smoothness by toggling the simulated server tick rate slider."
+    },
+    {
+      "title": "Seeded Procedural Worlds",
+      "tag": "Algorithms",
       "difficulty": "Hard",
-      "summary": "Group lit cells into 2x2 shapes or L-shapes rather than memorizing coordinates one by one.",
-      "interactiveTip": "Reach Level 5 in the Memory Pattern Matrix."
+      "summary": "Algorithms like Perlin noise and Wave Function Collapse generate vast, varied environments from compact rule sets rather than hand-placed assets. Using a deterministic seed lets any player recreate the exact same world layout from a short text string.",
+      "interactiveTip": "Type a custom seed value into the mini map widget to generate a repeatable terrain pattern."
     }
   ],
   "quiz": [
     {
-      "question": "Which frame rate gives roughly 8.33 ms between frames?",
+      "question": "What is the primary purpose of 'coyote time' in platformer games?",
       "options": [
-        "60 FPS",
-        "120 FPS",
-        "144 FPS",
-        "30 FPS"
+        "Allowing a jump briefly after leaving a ledge",
+        "Slowing down time while aiming in mid-air",
+        "Increasing enemy speed after a player dodges",
+        "Saving checkpoint progress automatically"
+      ],
+      "answerIndex": 0,
+      "explanation": "Coyote time gives players a short input grace window after stepping off a ledge so controls feel more forgiving and responsive."
+    },
+    {
+      "question": "Which rendering technique wraps a game scene inside a textured cube or sphere to depict distant scenery efficiently?",
+      "options": [
+        "Ragdoll physics",
+        "Skyboxing",
+        "Bloom filtering",
+        "Pathfinding"
       ],
       "answerIndex": 1,
-      "explanation": "1000 ms / 120 frames = 8.33 ms per frame."
+      "explanation": "A skybox places flat textured surfaces around the camera to simulate faraway skies, mountains, or stars with minimal performance cost."
+    },
+    {
+      "question": "In multiplayer online games, what does a higher server tick rate directly improve?",
+      "options": [
+        "Monitor brightness levels",
+        "Disk installation speed",
+        "Simulation update frequency",
+        "Texture resolution quality"
+      ],
+      "answerIndex": 2,
+      "explanation": "A higher tick rate means the server recalculates positions, actions, and collisions more times per second."
     }
-  ]
+  ],
+  "category": "gaming",
+  "updatedAt": "2027-01-01T08:06:45.971Z"
 }
