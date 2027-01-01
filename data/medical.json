@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "The Heart's Natural Pacemaker",
-      "tag": "Cardiology",
+      "title": "The Blood-Brain Barrier",
+      "tag": "Neuroanatomy",
       "difficulty": "Intro",
-      "summary": "The sinoatrial (SA) node sits in the upper right atrium and generates electrical impulses that set a typical resting heart rate between 60 and 100 beats per minute. These signals pause briefly at the atrioventricular (AV) node so the atria can finish pumping blood before the ventricles contract.",
-      "interactiveTip": "Toggle the heart rate slider to compare resting sinus rhythm with brisk exercise pacing."
+      "summary": "Tightly packed endothelial cells line brain capillaries to keep pathogens and toxins out while allowing essential nutrients in. This selective shield helps maintain a stable chemical environment so neurons can fire reliably.",
+      "interactiveTip": "Hover over the capillary diagram to test which molecules can cross into brain tissue."
     },
     {
-      "title": "Inside the Blood-Brain Barrier",
-      "tag": "Neurology",
+      "title": "Your Gut's Second Brain",
+      "tag": "Neuroscience",
       "difficulty": "Medium",
-      "summary": "Tightly sealed endothelial cells line brain capillaries to form the blood-brain barrier, protecting neural tissue from fluctuating blood chemistry and circulating pathogens. Only small lipid-soluble molecules or nutrients with dedicated transport proteins cross easily into the central nervous system.",
-      "interactiveTip": "Drag sample molecules toward the capillary model to test which ones pass through."
+      "summary": "The enteric nervous system houses hundreds of millions of neurons embedded along the walls of the digestive tract. It coordinates digestion independently and exchanges constant signals with the central nervous system through the vagus nerve.",
+      "interactiveTip": "Toggle the vagus nerve slider to observe how stress signals shift digestive motility."
     },
     {
-      "title": "How the RAAS Regulates Pressure",
-      "tag": "Nephrology",
+      "title": "The Bohr Effect Explained",
+      "tag": "Physiology",
       "difficulty": "Hard",
-      "summary": "When renal blood flow drops, the kidneys release renin to launch a cascade producing angiotensin II. This potent signaling peptide constricts arterioles and triggers aldosterone release to retain sodium and water, restoring systemic blood pressure.",
-      "interactiveTip": "Lower the renal perfusion dial and track how quickly angiotensin II levels rise."
+      "summary": "Active tissues release carbon dioxide and metabolic acids, which lowers the local blood pH. This increased acidity changes hemoglobin's structure so it unloads oxygen more readily where demand is highest.",
+      "interactiveTip": "Drag the pH control lower on the dissociation graph to watch the curve shift to the right."
     }
   ],
   "quiz": [
     {
-      "question": "Which heart valve separates the left atrium from the left ventricle?",
+      "question": "Which type of glial cell wraps end-feet around brain capillaries to help maintain the blood-brain barrier?",
       "options": [
-        "Tricuspid valve",
-        "Mitral valve",
-        "Pulmonary valve",
-        "Aortic valve"
-      ],
-      "answerIndex": 1,
-      "explanation": "The mitral (bicuspid) valve prevents blood from flowing back into the left atrium when the left ventricle contracts."
-    },
-    {
-      "question": "Which immune cells are directly responsible for secreting large quantities of antibodies?",
-      "options": [
-        "Neutrophils",
-        "Eosinophils",
-        "Plasma cells",
-        "Platelets"
+        "Oligodendrocytes",
+        "Microglia",
+        "Astrocytes",
+        "Schwann cells"
       ],
       "answerIndex": 2,
-      "explanation": "Activated B lymphocytes differentiate into plasma cells that mass-produce antibodies tailored to a specific antigen."
+      "explanation": "Astrocytes surround cerebral capillaries with specialized end-feet to regulate barrier integrity and nutrient transport."
     },
     {
-      "question": "Which cellular organelle generates the majority of a cell's ATP through oxidative phosphorylation?",
+      "question": "Which cranial nerve acts as the main bidirectional communication pathway between the brain and the enteric nervous system?",
       "options": [
-        "Golgi apparatus",
-        "Lysosome",
-        "Peroxisome",
-        "Mitochondrion"
+        "Trigeminal nerve",
+        "Vagus nerve",
+        "Optic nerve",
+        "Glossopharyngeal nerve"
       ],
-      "answerIndex": 3,
-      "explanation": "The inner mitochondrial membrane houses the electron transport chain responsible for producing most cellular ATP."
+      "answerIndex": 1,
+      "explanation": "The vagus nerve carries both sensory feedback and parasympathetic motor signals between the brainstem and digestive organs."
+    },
+    {
+      "question": "According to the Bohr effect, how does a drop in local tissue pH affect hemoglobin?",
+      "options": [
+        "It decreases oxygen affinity so oxygen is released more easily",
+        "It increases oxygen affinity so oxygen stays tightly bound",
+        "It permanently converts hemoglobin into myoglobin",
+        "It prevents red blood cells from carrying carbon dioxide"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lower pH increases hydrogen ions that stabilize hemoglobin's low-affinity state, promoting oxygen offloading to active tissues."
     }
   ],
   "category": "medical",
-  "updatedAt": "2027-01-01T10:42:35.378Z"
+  "updatedAt": "2027-01-01T14:43:05.964Z"
 }
