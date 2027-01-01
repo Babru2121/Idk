@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Saturn's Icy Ring Illusion",
-      "tag": "Space Science",
-      "difficulty": "Intro",
-      "summary": "From a distance, Saturn's rings look like flat, solid discs, yet they are actually composed of billions of separate chunks of water ice and rock. These orbiting fragments range in size from microscopic dust grains to boulders as large as a house.",
-      "interactiveTip": "Zoom into the planetary ring slider to compare particle sizes against everyday objects."
-    },
-    {
-      "title": "Brain Signal Insulation",
-      "tag": "Neurobiology",
+      "title": "How Synapses Pass Signals",
+      "tag": "Neuroscience",
       "difficulty": "Medium",
-      "summary": "Many human nerve fibers are wrapped in a fatty substance called myelin, which functions similarly to the plastic insulation on an electrical wire. It allows nerve impulses to jump between tiny gaps along the fiber, dramatically accelerating how fast signals travel.",
-      "interactiveTip": "Toggle the myelin switch in the neuron simulator to race two electrical signals."
+      "summary": "Neurons rarely touch each other directly; instead, they communicate across microscopic gaps called synapses using chemical messengers known as neurotransmitters. When an electrical impulse reaches the end of a neuron, it triggers the release of these messengers to excite or inhibit the neighboring cell.",
+      "interactiveTip": "Click the Neuron Pathway diagram to step through an electrical impulse in slow motion."
     },
     {
-      "title": "The Birthday Attack Paradox",
-      "tag": "Cryptography",
+      "title": "Why Octopuses Edit RNA",
+      "tag": "Marine Biology",
       "difficulty": "Hard",
-      "summary": "In a room of just 23 people, there is slightly over a 50% chance that two individuals share the exact same birthday. Cryptographers apply this same probability principle to evaluate how easily two different inputs might produce an identical hash value.",
-      "interactiveTip": "Add random profiles to the crowd generator until you trigger your first match."
+      "summary": "Unlike most animals that rely almost strictly on DNA mutations to evolve, octopuses and other coleoid cephalopods extensively recode their own messenger RNA. This flexible process lets them rapidly adjust the proteins in their nervous system to cope with changing ocean temperatures.",
+      "interactiveTip": "Toggle the water temperature slider in the lab simulation to observe protein changes."
+    },
+    {
+      "title": "Gravity Assists in Spaceflight",
+      "tag": "Astrophysics",
+      "difficulty": "Intro",
+      "summary": "Spacecraft can gain or lose speed without burning extra fuel by swinging closely past a moving planet in a maneuver called a gravity assist. The probe borrows a tiny fraction of the planet's orbital momentum, dramatically shortening trips to the outer solar system.",
+      "interactiveTip": "Adjust the approach angle in the Orbit Sandbox to slingshot the probe past Jupiter."
     }
   ],
   "quiz": [
     {
-      "question": "What are Saturn's iconic rings primarily composed of?",
+      "question": "What type of messenger allows most neurons to communicate across a chemical synapse?",
       "options": [
-        "Solid bands of magnetized iron",
-        "Clouds of glowing plasma and neon",
-        "Billions of chunks of water ice and rock",
-        "Compressed sheets of liquid methane"
-      ],
-      "answerIndex": 2,
-      "explanation": "Saturn's rings consist of countless orbiting fragments of water ice and rock ranging from fine dust to large boulders."
-    },
-    {
-      "question": "What is the primary role of the myelin sheath surrounding many nerve fibers?",
-      "options": [
-        "To produce new red blood cells",
-        "To insulate the fiber and speed up electrical signals",
-        "To store long-term visual memories directly",
-        "To regulate blood pressure in the lungs"
-      ],
-      "answerIndex": 1,
-      "explanation": "Myelin insulates the nerve axon, enabling electrical impulses to leap between gaps and travel much more rapidly."
-    },
-    {
-      "question": "How many people need to be in a room for there to be a greater than 50% chance that two share a birthday?",
-      "options": [
-        "23",
-        "50",
-        "183",
-        "365"
+        "Neurotransmitters",
+        "Red blood cells",
+        "Lipid droplets",
+        "Muscle fibers"
       ],
       "answerIndex": 0,
-      "explanation": "Comparing every possible pair among 23 people produces 253 unique pairings, pushing the chance of a shared birthday just past 50%."
+      "explanation": "Neurotransmitters diffuse across the synaptic cleft to bind with receptors on the receiving neuron."
+    },
+    {
+      "question": "How do coleoid cephalopods like octopuses rapidly adapt proteins in their nervous system?",
+      "options": [
+        "Splitting their chromosomes",
+        "Recoding messenger RNA",
+        "Replacing their bones",
+        "Storing extra sunlight"
+      ],
+      "answerIndex": 1,
+      "explanation": "Extensive RNA editing allows octopuses to modify protein functions without altering their underlying DNA sequence."
+    },
+    {
+      "question": "Where does a spacecraft get its extra speed during a gravity assist maneuver?",
+      "options": [
+        "From the planet's orbital momentum",
+        "From solar flares bouncing off its shields",
+        "From friction in the planet's core",
+        "From magnetic storms near the equator"
+      ],
+      "answerIndex": 0,
+      "explanation": "A gravity assist transfers a minuscule portion of the planet's orbital energy to accelerate or decelerate the spacecraft."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-01T05:49:45.843Z"
+  "updatedAt": "2027-01-01T09:45:24.084Z"
 }
