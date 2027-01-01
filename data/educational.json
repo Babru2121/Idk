@@ -1,26 +1,62 @@
 {
-  "category": "educational",
-  "updatedAt": "Starter pack (waiting for first hourly Gemini run)",
   "updates": [
     {
-      "title": "Why 45\u00b0 Maximizes Flat-Ground Range",
-      "tag": "Physics",
+      "title": "The Science of Tidal Locking",
+      "tag": "Astronomy",
+      "difficulty": "Medium",
+      "summary": "The Moon rotates on its axis at the exact same rate it orbits Earth, keeping the same hemisphere facing us. This happens because Earth's gravity gradually stretched the Moon and slowed its spin over millions of years.",
+      "interactiveTip": "Click the orbital simulator below to watch the Moon's rotation match its orbit."
+    },
+    {
+      "title": "How Neurons Send Signals",
+      "tag": "Neuroscience",
       "difficulty": "Intro",
-      "summary": "In ideal projectile motion without air resistance, 45\u00b0 balances horizontal speed and hang time.",
-      "interactiveTip": "Compare 30\u00b0, 45\u00b0, and 60\u00b0 at 60 m/s in the simulator."
+      "summary": "Brain cells communicate using tiny electrical impulses called action potentials that travel down long fibers. When a signal reaches a microscopic gap between cells, chemical messengers carry the message across.",
+      "interactiveTip": "Hover over the neuron diagram to trigger a step-by-step impulse animation."
+    },
+    {
+      "title": "Dijkstra's Shortest Path",
+      "tag": "Algorithms",
+      "difficulty": "Hard",
+      "summary": "Invented in 1956, Dijkstra's algorithm explores neighboring points systematically to find the lowest-cost route through a weighted graph. Modern navigation apps adapt variations of this logic to steer around traffic in seconds.",
+      "interactiveTip": "Drag obstacle tiles onto the grid visualizer to watch the optimal path recalculate."
     }
   ],
   "quiz": [
     {
-      "question": "Ignoring air resistance, which launch angle gives the longest horizontal range on level ground?",
+      "question": "Why do observers on Earth always see the same side of the Moon?",
       "options": [
-        "30\u00b0",
-        "45\u00b0",
-        "60\u00b0",
-        "75\u00b0"
+        "The Moon does not rotate on its axis",
+        "Earth blocks sunlight from the far side",
+        "Its rotation period matches its orbital period",
+        "The Moon hovers above a single continent"
       ],
-      "answerIndex": 1,
-      "explanation": "sin(2\u03b8) peaks at \u03b8 = 45\u00b0."
+      "answerIndex": 2,
+      "explanation": "Tidal locking causes the Moon to spin once on its axis for every single orbit it completes around Earth."
+    },
+    {
+      "question": "What is the tiny gap between two neurons where chemical messengers are exchanged?",
+      "options": [
+        "Synapse",
+        "Axon",
+        "Dendrite",
+        "Myelin"
+      ],
+      "answerIndex": 0,
+      "explanation": "Electrical impulses trigger the release of neurotransmitters across the synapse to pass signals to neighboring cells."
+    },
+    {
+      "question": "What classic computing problem was Dijkstra's algorithm designed to solve?",
+      "options": [
+        "Compressing large image files",
+        "Generating random encryption keys",
+        "Sorting lists in reverse order",
+        "Finding the shortest path between nodes"
+      ],
+      "answerIndex": 3,
+      "explanation": "Dijkstra's algorithm evaluates edge weights to identify the least costly route from a starting point to a destination."
     }
-  ]
+  ],
+  "category": "educational",
+  "updatedAt": "2027-01-01T05:36:30.417Z"
 }
