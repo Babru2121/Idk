@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Light's Sonic Boom",
-      "tag": "Nuclear Physics",
+      "title": "Neutron Star Density",
+      "tag": "Astrophysics",
       "difficulty": "Intro",
-      "summary": "When charged particles travel through water faster than light moves in that medium, they emit an eerie blue glow called Cherenkov radiation. This phenomenon is the optical equivalent of a sonic boom created by a supersonic jet.",
-      "interactiveTip": "Drag the particle speed slider past light's speed in water to trigger the blue shockwave."
+      "summary": "Neutron stars are the collapsed cores of massive supergiant stars packed with incredible density. Just a single teaspoon of neutron star material would weigh about a billion tons on Earth.",
+      "interactiveTip": "Drag the density slider to compare a teaspoon of Earth rock with neutron star matter."
     },
     {
-      "title": "Cellular Rotary Motors",
-      "tag": "Molecular Biology",
+      "title": "Tardigrade Survival Modes",
+      "tag": "Microbiology",
       "difficulty": "Medium",
-      "summary": "Inside your mitochondria, an enzyme called ATP synthase physically spins like a microscopic turbine to build cellular fuel. Driven by a steady stream of protons, it often rotates around 100 times per second to recharge your body's energy supply.",
-      "interactiveTip": "Tap the proton gate to boost flow rate and watch ATP production climb."
+      "summary": "When deprived of water, tardigrades curl up and enter a dormant state called cryptobiosis where their metabolism drops drastically. In this tun state, they can withstand extreme temperatures, radiation, and even the vacuum of space.",
+      "interactiveTip": "Toggle the moisture level in the habitat simulator to watch a tardigrade enter cryptobiosis."
     },
     {
-      "title": "Superionic Ice Worlds",
-      "tag": "Planetary Science",
+      "title": "Quantum Superposition Limits",
+      "tag": "Quantum Physics",
       "difficulty": "Hard",
-      "summary": "Deep inside ice giants like Neptune and Uranus, extreme pressure and heat transform water into superionic ice, a state that behaves as both solid and liquid. Oxygen atoms lock into a rigid crystal lattice while hydrogen ions flow freely through it, helping generate complex magnetic fields.",
-      "interactiveTip": "Adjust the temperature and pressure dials to explore water's exotic phase boundaries."
+      "summary": "Quantum particles can exist in a linear combination of multiple states until measured, a phenomenon known as superposition. Larger objects lose this behavior almost instantaneously through decoherence as they interact with their surrounding environment.",
+      "interactiveTip": "Switch the particle size dial up to observe how environmental noise triggers wave function collapse."
     }
   ],
   "quiz": [
     {
-      "question": "What causes the distinctive blue glow known as Cherenkov radiation in underwater nuclear reactors?",
+      "question": "Which phenomenon explains why the sky appears blue during the day?",
       "options": [
-        "Boiling water reflecting the metal core",
-        "Charged particles moving faster than light in water",
-        "Blue LED safety lights positioned below the tanks",
-        "Chemical reactions between uranium and dissolved oxygen"
-      ],
-      "answerIndex": 1,
-      "explanation": "Cherenkov radiation occurs when a charged particle travels through a medium like water faster than the speed of light within that same medium."
-    },
-    {
-      "question": "What directly drives the spinning motion of ATP synthase inside mitochondria?",
-      "options": [
-        "A flow of protons moving across a membrane",
-        "Electrical signals arriving from motor neurons",
-        "Random collisions with stored fat molecules",
-        "Direct absorption of visible light through the skin"
+        "Rayleigh scattering",
+        "Refraction through ice",
+        "Thermal radiation",
+        "Doppler shift"
       ],
       "answerIndex": 0,
-      "explanation": "Protons moving down their electrochemical gradient turn the rotary shaft of ATP synthase much like rushing water spins a hydroelectric turbine."
+      "explanation": "Air molecules scatter shorter blue wavelengths of sunlight in all directions much more strongly than longer red wavelengths."
     },
     {
-      "question": "How are atoms arranged inside the superionic ice found deep within Uranus and Neptune?",
+      "question": "What is the chemical symbol for the element tungsten?",
       "options": [
-        "Water molecules evaporate into a superheated steam",
-        "Hydrogen locks into a solid while oxygen drifts away",
-        "Oxygen forms a solid lattice while hydrogen ions flow freely",
-        "Both hydrogen and oxygen freeze into standard cubic ice"
+        "Tu",
+        "Tg",
+        "W",
+        "Tn"
       ],
       "answerIndex": 2,
-      "explanation": "Extreme heat and pressure hold oxygen atoms in a rigid crystal framework while freeing hydrogen ions to diffuse through it like a liquid."
+      "explanation": "Tungsten uses the symbol W from its German name, wolfram, which derives from the mineral wolframite."
+    },
+    {
+      "question": "Which organelle is primarily responsible for producing cellular energy in the form of ATP?",
+      "options": [
+        "Ribosome",
+        "Golgi apparatus",
+        "Lysosome",
+        "Mitochondrion"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mitochondria carry out cellular respiration to convert nutrients into adenosine triphosphate for the cell."
     }
   ],
   "category": "science",
-  "updatedAt": "2027-01-01T15:41:06.116Z"
+  "updatedAt": "2027-01-01T19:37:42.645Z"
 }
