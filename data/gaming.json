@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Frame Rates and Smooth Play",
-      "tag": "Graphics",
+      "title": "Frame Rate vs. Refresh Rate",
+      "tag": "Display Tech",
       "difficulty": "Intro",
-      "summary": "Frame rate, measured in frames per second (FPS), determines how smoothly motion appears on screen during gameplay. Higher frame rates like 60 or 120 FPS also shorten frame time, helping controls feel more responsive in fast-paced games.",
-      "interactiveTip": "Toggle the FPS comparison widget on the page to spot the motion difference between 30 and 60 FPS."
+      "summary": "Frame rate (FPS) measures how many unique images your GPU generates each second, while refresh rate (Hz) measures how often your monitor updates the screen. Syncing these two values reduces screen tearing and delivers smoother motion during fast-paced gameplay.",
+      "interactiveTip": "Toggle the FPS preview widget to compare 30, 60, and 120 frames per second side by side."
     },
     {
-      "title": "The Secret of Coyote Time",
+      "title": "Why Coyote Time Feels Great",
       "tag": "Game Design",
       "difficulty": "Medium",
-      "summary": "Many platformers include \"coyote time,\" a brief grace period of a few frames after walking off a ledge where a jump still registers. This subtle design trick makes controls feel more forgiving by accounting for human reaction timing rather than enforcing strict physics.",
-      "interactiveTip": "Try the platformer mini-sandbox and press jump a split second after stepping off an edge."
+      "summary": "Named after classic cartoon physics, coyote time gives players a brief grace window—usually 80 to 150 milliseconds—to jump right after stepping off a ledge. Designers often pair it with jump buffering so controls feel crisp and forgiving instead of frustrating.",
+      "interactiveTip": "Drag the grace-window slider in the mini platformer demo to test how ledge timing changes."
     },
     {
-      "title": "Building Worlds with Noise",
-      "tag": "Algorithms",
+      "title": "How Rollback Netcode Works",
+      "tag": "Networking",
       "difficulty": "Hard",
-      "summary": "Procedural generation uses deterministic algorithms like Perlin or Simplex noise to craft natural-looking terrain from a single numerical seed. Because identical algorithms and seeds always yield the same layout, players can share entire virtual worlds using a short string of characters.",
-      "interactiveTip": "Enter a custom seed into the terrain generator to see how changing a single digit reshapes the map."
+      "summary": "Rather than pausing a match to wait for delayed remote inputs, rollback netcode predicts an opponent's next move and runs frames locally right away. When the true packet arrives, the engine instantly rewinds, applies the correction, and resimulates forward within a single frame.",
+      "interactiveTip": "Raise the simulated ping slider to 100 ms in the sandbox to watch prediction corrections occur."
     }
   ],
   "quiz": [
     {
-      "question": "In platformer game design, what is \"coyote time\"?",
+      "question": "What visual artifact does synchronizing frame rate with monitor refresh rate primarily help prevent?",
       "options": [
-        "A brief window allowing a jump just after leaving a ledge",
-        "The pause before an enemy launches an attack",
-        "A loading screen disguised as an elevator ride",
-        "The cooldown period after using a special ability"
+        "Screen tearing",
+        "Controller drift",
+        "Audio clipping",
+        "Shader compilation"
       ],
       "answerIndex": 0,
-      "explanation": "Coyote time gives players a short grace period of a few frames to jump after walking off a platform, making controls feel fairer."
+      "explanation": "Aligning frame delivery with the display's refresh cycle stops parts of two different frames from showing at once."
     },
     {
-      "question": "Which metric measures the round-trip time for data to travel between your device and a game server?",
+      "question": "In 2D platformer design, what is 'coyote time'?",
       "options": [
-        "Frame rate (FPS)",
-        "Screen resolution",
-        "Ping (latency)",
-        "Anti-aliasing"
-      ],
-      "answerIndex": 2,
-      "explanation": "Ping is measured in milliseconds and tracks how quickly network signals travel to the server and back to your device."
-    },
-    {
-      "question": "What is the primary role of a \"seed\" in procedurally generated games?",
-      "options": [
-        "It automatically unlocks hidden endgame bosses",
-        "It serves as the starting input that determines the generated world",
-        "It compresses audio files to reduce download size",
-        "It synchronizes a monitor's refresh rate with the GPU"
+        "Bonus points earned for midair combos",
+        "A short grace window to jump after leaving a ledge",
+        "Invulnerability frames right after taking damage",
+        "A countdown timer that speeds up background music"
       ],
       "answerIndex": 1,
-      "explanation": "Generation algorithms use the seed as an initial value so the same input consistently reproduces the exact same virtual world."
+      "explanation": "Coyote time lets players execute a jump briefly after walking off a platform so inputs feel fairer and more responsive."
+    },
+    {
+      "question": "How does rollback netcode handle a delayed input packet from a remote player?",
+      "options": [
+        "It disconnects the slower connection automatically",
+        "It freezes both players until packets align",
+        "It predicts the move and resimulates if the prediction was wrong",
+        "It permanently caps the match at 15 FPS"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rollback netcode preserves responsive local play by predicting inputs and correcting mispredictions almost instantly."
     }
   ],
   "category": "gaming",
-  "updatedAt": "2027-01-01T16:38:44.606Z"
+  "updatedAt": "2027-01-01T20:28:36.219Z"
 }
