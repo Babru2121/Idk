@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "How Synapses Pass Signals",
-      "tag": "Neuroscience",
+      "title": "How Myelin Speeds Up Signals",
+      "tag": "Neurobiology",
       "difficulty": "Medium",
-      "summary": "Neurons rarely touch each other directly; instead, they communicate across microscopic gaps called synapses using chemical messengers known as neurotransmitters. When an electrical impulse reaches the end of a neuron, it triggers the release of these messengers to excite or inhibit the neighboring cell.",
-      "interactiveTip": "Click the Neuron Pathway diagram to step through an electrical impulse in slow motion."
+      "summary": "Myelin is a fatty insulating layer wrapped around the axons of many nerve cells. By forcing electrical impulses to jump between tiny gaps called nodes of Ranvier, myelin makes neural transmission dramatically faster.",
+      "interactiveTip": "Tap the signal race toggle to compare myelinated and unmyelinated nerve speeds side by side."
     },
     {
-      "title": "Why Octopuses Edit RNA",
-      "tag": "Marine Biology",
-      "difficulty": "Hard",
-      "summary": "Unlike most animals that rely almost strictly on DNA mutations to evolve, octopuses and other coleoid cephalopods extensively recode their own messenger RNA. This flexible process lets them rapidly adjust the proteins in their nervous system to cope with changing ocean temperatures.",
-      "interactiveTip": "Toggle the water temperature slider in the lab simulation to observe protein changes."
-    },
-    {
-      "title": "Gravity Assists in Spaceflight",
+      "title": "Cosmic Magnifying Glasses",
       "tag": "Astrophysics",
+      "difficulty": "Hard",
+      "summary": "Massive galaxy clusters curve the fabric of spacetime enough to bend light passing behind them, a phenomenon called gravitational lensing. Astronomers use these natural lenses to spot faint, distant galaxies that would otherwise remain invisible.",
+      "interactiveTip": "Drag the galaxy mass slider to watch how background starlight bends into an Einstein ring."
+    },
+    {
+      "title": "Ancient Greek Gearwork",
+      "tag": "Ancient Tech",
       "difficulty": "Intro",
-      "summary": "Spacecraft can gain or lose speed without burning extra fuel by swinging closely past a moving planet in a maneuver called a gravity assist. The probe borrows a tiny fraction of the planet's orbital momentum, dramatically shortening trips to the outer solar system.",
-      "interactiveTip": "Adjust the approach angle in the Orbit Sandbox to slingshot the probe past Jupiter."
+      "summary": "Recovered from a shipwreck in 1901, the Antikythera mechanism is a 2,000-year-old bronze analog computer built with dozens of interlocking gears. It predicted eclipses, lunar phases, and the four-year cycle of the ancient Olympic Games.",
+      "interactiveTip": "Spin the virtual hand crank to align the bronze dials with a simulated solar eclipse."
     }
   ],
   "quiz": [
     {
-      "question": "What type of messenger allows most neurons to communicate across a chemical synapse?",
+      "question": "What are the tiny uninsulated gaps along a myelinated axon where nerve signals jump?",
       "options": [
-        "Neurotransmitters",
-        "Red blood cells",
-        "Lipid droplets",
-        "Muscle fibers"
-      ],
-      "answerIndex": 0,
-      "explanation": "Neurotransmitters diffuse across the synaptic cleft to bind with receptors on the receiving neuron."
-    },
-    {
-      "question": "How do coleoid cephalopods like octopuses rapidly adapt proteins in their nervous system?",
-      "options": [
-        "Splitting their chromosomes",
-        "Recoding messenger RNA",
-        "Replacing their bones",
-        "Storing extra sunlight"
+        "Synaptic clefts",
+        "Nodes of Ranvier",
+        "Dendritic spines",
+        "Golgi bodies"
       ],
       "answerIndex": 1,
-      "explanation": "Extensive RNA editing allows octopuses to modify protein functions without altering their underlying DNA sequence."
+      "explanation": "Electrical impulses leap between nodes of Ranvier during saltatory conduction, making neural signaling much faster."
     },
     {
-      "question": "Where does a spacecraft get its extra speed during a gravity assist maneuver?",
+      "question": "What causes gravitational lensing to bend light from distant galaxies?",
       "options": [
-        "From the planet's orbital momentum",
-        "From solar flares bouncing off its shields",
-        "From friction in the planet's core",
-        "From magnetic storms near the equator"
+        "Refraction through thick cosmic dust clouds",
+        "Magnetic fields pushing photons off course",
+        "Curvature of spacetime created by massive objects",
+        "Shockwaves traveling through interstellar gas"
       ],
-      "answerIndex": 0,
-      "explanation": "A gravity assist transfers a minuscule portion of the planet's orbital energy to accelerate or decelerate the spacecraft."
+      "answerIndex": 2,
+      "explanation": "Massive objects like galaxy clusters warp spacetime, causing passing light rays to follow curved paths."
+    },
+    {
+      "question": "What was the primary purpose of the ancient Antikythera mechanism?",
+      "options": [
+        "Measuring ship speed across open water",
+        "Calculating astronomical positions and eclipses",
+        "Converting seawater into drinkable water",
+        "Encrypting messages with rotating bronze rings"
+      ],
+      "answerIndex": 1,
+      "explanation": "Its precision bronze gears modeled celestial cycles to predict eclipses, moon phases, and athletic festival dates."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-01T09:45:24.084Z"
+  "updatedAt": "2027-01-01T13:50:43.063Z"
 }
