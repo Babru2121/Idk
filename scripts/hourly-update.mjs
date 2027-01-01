@@ -11,7 +11,7 @@ const CATEGORIES = ['gaming', 'educational', 'medical', 'science'];
 const hourIndex = new Date().getUTCHours() % CATEGORIES.length;
 const targetCategory = process.env.FORCE_CATEGORY || CATEGORIES[hourIndex];
 
-const MODEL = 'gemini-2.5-flash';
+const MODEL = 'gemini-helium';
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${API_KEY}`;
 
 function validateCategoryPayload(obj, expectedCat) {
