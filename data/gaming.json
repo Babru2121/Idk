@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "FPS vs. Monitor Refresh Rate",
-      "tag": "Display Tech",
+      "title": "Frame Rates and Smooth Play",
+      "tag": "Graphics",
       "difficulty": "Intro",
-      "summary": "Frame rate (FPS) measures how many images your graphics processor renders each second, while refresh rate (Hz) measures how often your monitor redraws the screen. Matching high FPS with a higher refresh rate lowers visual latency and keeps fast camera movement clear.",
-      "interactiveTip": "Spot how fast you can read the question and lock in your answer on the first quiz item below."
+      "summary": "Frame rate, measured in frames per second (FPS), determines how smoothly motion appears on screen during gameplay. Higher frame rates like 60 or 120 FPS also shorten frame time, helping controls feel more responsive in fast-paced games.",
+      "interactiveTip": "Toggle the FPS comparison widget on the page to spot the motion difference between 30 and 60 FPS."
     },
     {
-      "title": "How Rollback Netcode Cuts Lag",
-      "tag": "Netcode",
+      "title": "The Secret of Coyote Time",
+      "tag": "Game Design",
       "difficulty": "Medium",
-      "summary": "In online fighting and action games, rollback netcode predicts an opponent's next move locally so the game never pauses for delayed network packets. When the prediction differs from the real input, the engine briefly rewinds and replays those frames instantaneously.",
-      "interactiveTip": "Keep the term 'rollback' in mind and see if you can identify how it works without hints in the quiz."
+      "summary": "Many platformers include \"coyote time,\" a brief grace period of a few frames after walking off a ledge where a jump still registers. This subtle design trick makes controls feel more forgiving by accounting for human reaction timing rather than enforcing strict physics.",
+      "interactiveTip": "Try the platformer mini-sandbox and press jump a split second after stepping off an edge."
     },
     {
-      "title": "A* Pathfinding in Strategy Games",
-      "tag": "Game AI",
+      "title": "Building Worlds with Noise",
+      "tag": "Algorithms",
       "difficulty": "Hard",
-      "summary": "Strategy and role-playing games rely on the A* algorithm to route units around obstacles without scanning every tile on the map. It scores each candidate step by adding the distance already traveled to an estimated distance remaining to the goal.",
-      "interactiveTip": "Note the two values A* combines, then verify your recall in the final quiz question."
+      "summary": "Procedural generation uses deterministic algorithms like Perlin or Simplex noise to craft natural-looking terrain from a single numerical seed. Because identical algorithms and seeds always yield the same layout, players can share entire virtual worlds using a short string of characters.",
+      "interactiveTip": "Enter a custom seed into the terrain generator to see how changing a single digit reshapes the map."
     }
   ],
   "quiz": [
     {
-      "question": "What happens when a game runs at 144 FPS on a 60 Hz monitor without adaptive sync?",
+      "question": "In platformer game design, what is \"coyote time\"?",
       "options": [
-        "The screen can only complete 60 full refreshes per second",
-        "The monitor automatically upgrades itself to 144 Hz",
-        "The game slows down to half speed",
-        "Colors invert to lower graphics bandwidth"
+        "A brief window allowing a jump just after leaving a ledge",
+        "The pause before an enemy launches an attack",
+        "A loading screen disguised as an elevator ride",
+        "The cooldown period after using a special ability"
       ],
       "answerIndex": 0,
-      "explanation": "A 60 Hz display refreshes 60 times each second, so extra rendered frames cannot all be shown as full images and may cause screen tearing."
+      "explanation": "Coyote time gives players a short grace period of a few frames to jump after walking off a platform, making controls feel fairer."
     },
     {
-      "question": "In rollback netcode, what does the game engine do when a predicted remote input turns out to be wrong?",
+      "question": "Which metric measures the round-trip time for data to travel between your device and a game server?",
       "options": [
-        "Disconnects the player with higher ping",
-        "Rewinds briefly and replays frames with the actual input",
-        "Freezes both characters for five seconds",
-        "Reduces screen resolution for the rest of the match"
+        "Frame rate (FPS)",
+        "Screen resolution",
+        "Ping (latency)",
+        "Anti-aliasing"
       ],
-      "answerIndex": 1,
-      "explanation": "Rollback briefly steps back to the mispredicted frame, applies the real input, and simulates forward to keep controls responsive."
+      "answerIndex": 2,
+      "explanation": "Ping is measured in milliseconds and tracks how quickly network signals travel to the server and back to your device."
     },
     {
-      "question": "Which two values does the A* pathfinding algorithm combine to choose the best next node?",
+      "question": "What is the primary role of a \"seed\" in procedurally generated games?",
       "options": [
-        "Frame time and network ping",
-        "Distance traveled so far and estimated distance to the goal",
-        "Screen resolution and texture memory",
-        "Character health and enemy level"
+        "It automatically unlocks hidden endgame bosses",
+        "It serves as the starting input that determines the generated world",
+        "It compresses audio files to reduce download size",
+        "It synchronizes a monitor's refresh rate with the GPU"
       ],
       "answerIndex": 1,
-      "explanation": "A* balances the actual cost from the start with a heuristic estimate to the target to find optimal paths efficiently."
+      "explanation": "Generation algorithms use the seed as an initial value so the same input consistently reproduces the exact same virtual world."
     }
   ],
   "category": "gaming",
-  "updatedAt": "2027-01-01T12:41:45.531Z"
+  "updatedAt": "2027-01-01T16:38:44.606Z"
 }
