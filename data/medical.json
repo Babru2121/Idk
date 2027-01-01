@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "The Blood-Brain Barrier",
-      "tag": "Neurobiology",
+      "title": "Proprioception: Your Sixth Sense",
+      "tag": "Neuroscience",
       "difficulty": "Intro",
-      "summary": "The blood-brain barrier is a highly selective border of tightly packed endothelial cells lining the brain's blood vessels. It protects delicate neural tissue from pathogens and toxins while allowing essential molecules like oxygen and glucose to pass through.",
-      "interactiveTip": "Zoom into the brain cross-section and test which molecules can cross the vessel wall."
+      "summary": "Proprioception is the body's ability to sense its position, motion, and equilibrium without relying on sight. Specialized receptors in your muscles and joints send continuous feedback to the cerebellum to keep movements smooth.",
+      "interactiveTip": "Close your eyes and smoothly touch the tip of your nose with your index finger."
     },
     {
-      "title": "Cardiac Conduction Pathway",
-      "tag": "Cardiology",
+      "title": "The Blood-Brain Barrier",
+      "tag": "Anatomy",
       "difficulty": "Medium",
-      "summary": "Known as the heart's natural pacemaker, the sinoatrial node generates the electrical impulses that set your heartbeat. The signal pauses briefly at the atrioventricular node so the ventricles can fully fill with blood before contracting.",
-      "interactiveTip": "Adjust the heart rate slider to watch the electrical impulse travel down the Purkinje fibers."
+      "summary": "The blood-brain barrier is a tightly sealed layer of endothelial cells that shields the central nervous system from toxins and pathogens. It selectively permits essential nutrients like oxygen and glucose to cross while blocking most large molecules.",
+      "interactiveTip": "Compare the capillary diagram toggles to inspect tight junctions in brain vessels."
     },
     {
-      "title": "Antibody Affinity Maturation",
-      "tag": "Immunology",
+      "title": "How RAAS Regulates Blood Pressure",
+      "tag": "Physiology",
       "difficulty": "Hard",
-      "summary": "During an active immune response, B cells undergo somatic hypermutation inside lymph node germinal centers to refine their surface receptors. Clones that bind most tightly to an antigen are selectively spared, progressively strengthening antibody precision.",
-      "interactiveTip": "Launch the germinal center simulator to mutate B-cell receptors and select the strongest binders."
+      "summary": "The kidneys help govern long-term blood pressure through the renin-angiotensin-aldosterone system (RAAS). When renal blood flow drops, renin triggers a cascade that produces angiotensin II, narrowing blood vessels and encouraging sodium retention.",
+      "interactiveTip": "Drag the blood pressure slider downward to step through the hormone feedback loop."
     }
   ],
   "quiz": [
     {
-      "question": "Which structure serves as the heart's primary natural pacemaker by initiating each electrical beat?",
+      "question": "Which part of the brain primarily integrates proprioceptive signals to coordinate balance and smooth movement?",
       "options": [
-        "Atrioventricular (AV) node",
-        "Sinoatrial (SA) node",
-        "Bundle of His",
-        "Purkinje fibers"
-      ],
-      "answerIndex": 1,
-      "explanation": "The sinoatrial (SA) node in the right atrium automatically generates the electrical impulses that set the heart's baseline rhythm."
-    },
-    {
-      "question": "Which primary energy source efficiently crosses the healthy blood-brain barrier via specialized transport proteins?",
-      "options": [
-        "Glucose",
-        "Large antibodies",
-        "Albumin",
-        "Red blood cells"
+        "Cerebellum",
+        "Amygdala",
+        "Hippocampus",
+        "Occipital lobe"
       ],
       "answerIndex": 0,
-      "explanation": "Specialized transporter proteins carry glucose across the blood-brain barrier to fuel the brain's continuous metabolic demand."
+      "explanation": "The cerebellum processes feedback from muscles, tendons, and joints to fine-tune posture and coordination."
     },
     {
-      "question": "Where do activated B cells undergo somatic hypermutation to improve antibody binding strength?",
+      "question": "Which substance readily crosses the blood-brain barrier via specialized transport to fuel neurons?",
       "options": [
-        "Thymic cortex",
-        "Bone marrow stroma",
-        "Lymph node germinal centers",
-        "Hepatic sinusoids"
+        "Large plasma proteins",
+        "Glucose",
+        "Antibodies",
+        "Red blood cells"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dedicated transporter proteins shuttle glucose across the barrier to meet the brain's continuous energy demand."
+    },
+    {
+      "question": "What is the primary direct effect of angiotensin II on blood vessels?",
+      "options": [
+        "It dissolves blood clots",
+        "It triggers vasodilation",
+        "It causes vasoconstriction",
+        "It generates red blood cells"
       ],
       "answerIndex": 2,
-      "explanation": "Activated B cells rapidly divide and mutate their receptor genes inside germinal centers within lymph nodes and other secondary lymphoid organs."
+      "explanation": "Angiotensin II constricts vascular smooth muscle, which rapidly increases resistance and raises blood pressure."
     }
   ],
   "category": "medical",
-  "updatedAt": "2027-01-01T18:32:21.878Z"
+  "updatedAt": "2027-01-01T22:27:04.993Z"
 }
