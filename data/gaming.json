@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Coyote Time in Platformers",
-      "tag": "Game Design",
+      "title": "FPS vs. Monitor Refresh Rate",
+      "tag": "Display Tech",
       "difficulty": "Intro",
-      "summary": "Coyote time is a brief grace period that allows players to jump for a few frames after walking off a ledge. Named after cartoon characters hovering briefly before falling, it makes platformer controls feel responsive and fair.",
-      "interactiveTip": "Try stepping slightly past a platform edge in the jump demo before pressing jump."
+      "summary": "Frame rate (FPS) measures how many images your graphics processor renders each second, while refresh rate (Hz) measures how often your monitor redraws the screen. Matching high FPS with a higher refresh rate lowers visual latency and keeps fast camera movement clear.",
+      "interactiveTip": "Spot how fast you can read the question and lock in your answer on the first quiz item below."
     },
     {
-      "title": "Frame Rate vs. Tick Rate",
-      "tag": "Networking",
+      "title": "How Rollback Netcode Cuts Lag",
+      "tag": "Netcode",
       "difficulty": "Medium",
-      "summary": "Frame rate measures how many images your screen renders per second, while tick rate measures how often a game server updates its simulation state. Competitive shooters often rely on 64Hz or 128Hz servers to keep hit registration accurate and consistent.",
-      "interactiveTip": "Compare the movement smoothness by toggling the simulated server tick rate slider."
+      "summary": "In online fighting and action games, rollback netcode predicts an opponent's next move locally so the game never pauses for delayed network packets. When the prediction differs from the real input, the engine briefly rewinds and replays those frames instantaneously.",
+      "interactiveTip": "Keep the term 'rollback' in mind and see if you can identify how it works without hints in the quiz."
     },
     {
-      "title": "Seeded Procedural Worlds",
-      "tag": "Algorithms",
+      "title": "A* Pathfinding in Strategy Games",
+      "tag": "Game AI",
       "difficulty": "Hard",
-      "summary": "Algorithms like Perlin noise and Wave Function Collapse generate vast, varied environments from compact rule sets rather than hand-placed assets. Using a deterministic seed lets any player recreate the exact same world layout from a short text string.",
-      "interactiveTip": "Type a custom seed value into the mini map widget to generate a repeatable terrain pattern."
+      "summary": "Strategy and role-playing games rely on the A* algorithm to route units around obstacles without scanning every tile on the map. It scores each candidate step by adding the distance already traveled to an estimated distance remaining to the goal.",
+      "interactiveTip": "Note the two values A* combines, then verify your recall in the final quiz question."
     }
   ],
   "quiz": [
     {
-      "question": "What is the primary purpose of 'coyote time' in platformer games?",
+      "question": "What happens when a game runs at 144 FPS on a 60 Hz monitor without adaptive sync?",
       "options": [
-        "Allowing a jump briefly after leaving a ledge",
-        "Slowing down time while aiming in mid-air",
-        "Increasing enemy speed after a player dodges",
-        "Saving checkpoint progress automatically"
+        "The screen can only complete 60 full refreshes per second",
+        "The monitor automatically upgrades itself to 144 Hz",
+        "The game slows down to half speed",
+        "Colors invert to lower graphics bandwidth"
       ],
       "answerIndex": 0,
-      "explanation": "Coyote time gives players a short input grace window after stepping off a ledge so controls feel more forgiving and responsive."
+      "explanation": "A 60 Hz display refreshes 60 times each second, so extra rendered frames cannot all be shown as full images and may cause screen tearing."
     },
     {
-      "question": "Which rendering technique wraps a game scene inside a textured cube or sphere to depict distant scenery efficiently?",
+      "question": "In rollback netcode, what does the game engine do when a predicted remote input turns out to be wrong?",
       "options": [
-        "Ragdoll physics",
-        "Skyboxing",
-        "Bloom filtering",
-        "Pathfinding"
+        "Disconnects the player with higher ping",
+        "Rewinds briefly and replays frames with the actual input",
+        "Freezes both characters for five seconds",
+        "Reduces screen resolution for the rest of the match"
       ],
       "answerIndex": 1,
-      "explanation": "A skybox places flat textured surfaces around the camera to simulate faraway skies, mountains, or stars with minimal performance cost."
+      "explanation": "Rollback briefly steps back to the mispredicted frame, applies the real input, and simulates forward to keep controls responsive."
     },
     {
-      "question": "In multiplayer online games, what does a higher server tick rate directly improve?",
+      "question": "Which two values does the A* pathfinding algorithm combine to choose the best next node?",
       "options": [
-        "Monitor brightness levels",
-        "Disk installation speed",
-        "Simulation update frequency",
-        "Texture resolution quality"
+        "Frame time and network ping",
+        "Distance traveled so far and estimated distance to the goal",
+        "Screen resolution and texture memory",
+        "Character health and enemy level"
       ],
-      "answerIndex": 2,
-      "explanation": "A higher tick rate means the server recalculates positions, actions, and collisions more times per second."
+      "answerIndex": 1,
+      "explanation": "A* balances the actual cost from the start with a heuristic estimate to the target to find optimal paths efficiently."
     }
   ],
   "category": "gaming",
-  "updatedAt": "2027-01-01T08:06:45.971Z"
+  "updatedAt": "2027-01-01T12:41:45.531Z"
 }
