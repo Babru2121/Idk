@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "The Power of Sleep Spindles",
-      "tag": "Neuroscience",
-      "difficulty": "Intro",
-      "summary": "During non-REM sleep, the brain produces brief bursts of electrical activity known as sleep spindles. These signals help transfer short-term memories into long-term storage while filtering out background noise.",
-      "interactiveTip": "Toggle the sleep stage visualizer to spot when spindles peak."
-    },
-    {
-      "title": "Why Mars Looks Rusty",
+      "title": "Venus Spins Backward",
       "tag": "Astronomy",
-      "difficulty": "Medium",
-      "summary": "Mars gets its reddish hue from iron oxide, commonly known as rust, spread widely across its dusty surface. Recent research suggests water-rich iron minerals may have formed under cooler, wetter ancient conditions.",
-      "interactiveTip": "Adjust the mineral composition sliders to compare Martian and Earth dust."
+      "difficulty": "Intro",
+      "summary": "Unlike most planets in our solar system, Venus exhibits retrograde rotation and spins clockwise when viewed from above the North Pole. Because it rotates so slowly, a single sidereal day on Venus lasts about 243 Earth days, which is longer than its 225-day orbital year.",
+      "interactiveTip": "Use the planetary orbit slider to compare the length of one day and one year across the inner planets."
     },
     {
-      "title": "How Hash Collisions Happen",
-      "tag": "Computing",
+      "title": "Synaptic Signal Relay",
+      "tag": "Neurobiology",
+      "difficulty": "Medium",
+      "summary": "Neurons transmit information rapidly using electrical impulses that travel down the axon to reach a microscopic junction called a synapse. At this gap, the impulse triggers the release of chemical neurotransmitters that bind to receptors on the neighboring cell.",
+      "interactiveTip": "Click the neuron diagram to animate an electrical signal crossing the synaptic cleft."
+    },
+    {
+      "title": "Memory-Saving Bloom Filters",
+      "tag": "Computer Science",
       "difficulty": "Hard",
-      "summary": "A hash collision occurs when two distinct inputs produce the exact same fixed-length output string. Because virtually infinite inputs map to a finite number of outputs, collisions are mathematically unavoidable.",
-      "interactiveTip": "Test two similar words in the hash generator to watch the outputs shift."
+      "summary": "A standard Bloom filter is a compact, probabilistic data structure used to test whether an item is part of a set without storing the items themselves. It can occasionally produce false positives, but it never produces false negatives, making it ideal for fast web caching and spell checkers.",
+      "interactiveTip": "Test adding words to the bit-array sandbox to see how hash collisions create false positives."
     }
   ],
   "quiz": [
     {
-      "question": "Which brain activity bursts during non-REM sleep help consolidate short-term memories into long-term storage?",
+      "question": "Which inner planet rotates clockwise (retrograde) and has a day longer than its year?",
       "options": [
-        "Alpha waves",
-        "Sleep spindles",
-        "Optic pulses",
-        "Retinal flashes"
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars"
       ],
       "answerIndex": 1,
-      "explanation": "Sleep spindles are brief electrical bursts in non-REM sleep that assist memory consolidation and block external sounds."
+      "explanation": "Venus spins slowly in the opposite direction to most planets, completing one rotation in 243 Earth days while orbiting the Sun in 225 days."
     },
     {
-      "question": "Which chemical compound is primarily responsible for the reddish color of the Martian surface?",
+      "question": "What is the microscopic gap where neurotransmitters carry signals from one neuron to another?",
       "options": [
-        "Copper sulfate",
-        "Silicon dioxide",
-        "Iron oxide",
-        "Calcium carbonate"
+        "Axon",
+        "Myelin",
+        "Synapse",
+        "Nucleus"
       ],
       "answerIndex": 2,
-      "explanation": "Iron oxide, commonly known as rust, coats the fine dust and rocks across the surface of Mars."
+      "explanation": "The synapse is the junction where chemical messengers bridge the space between the sending neuron and the receiving cell."
     },
     {
-      "question": "Which mathematical rule guarantees that a fixed-length hash function must eventually produce collisions?",
+      "question": "In a standard Bloom filter, which query result is mathematically guaranteed to be correct?",
       "options": [
-        "Pigeonhole principle",
-        "Pythagorean theorem",
-        "Law of cosines",
-        "Fibonacci sequence"
+        "The element is definitely in the set",
+        "The element was added most recently",
+        "The element appears exactly twice",
+        "The element is definitely not in the set"
       ],
-      "answerIndex": 0,
-      "explanation": "When there are more possible inputs than available output values, the pigeonhole principle ensures at least two inputs share an output."
+      "answerIndex": 3,
+      "explanation": "A standard Bloom filter never allows false negatives, so a negative result confirms the item was never inserted."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-01T17:30:29.086Z"
+  "updatedAt": "2027-01-01T21:26:57.741Z"
 }
