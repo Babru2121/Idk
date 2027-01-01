@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "How Myelin Speeds Up Signals",
-      "tag": "Neurobiology",
-      "difficulty": "Medium",
-      "summary": "Myelin is a fatty insulating layer wrapped around the axons of many nerve cells. By forcing electrical impulses to jump between tiny gaps called nodes of Ranvier, myelin makes neural transmission dramatically faster.",
-      "interactiveTip": "Tap the signal race toggle to compare myelinated and unmyelinated nerve speeds side by side."
-    },
-    {
-      "title": "Cosmic Magnifying Glasses",
-      "tag": "Astrophysics",
-      "difficulty": "Hard",
-      "summary": "Massive galaxy clusters curve the fabric of spacetime enough to bend light passing behind them, a phenomenon called gravitational lensing. Astronomers use these natural lenses to spot faint, distant galaxies that would otherwise remain invisible.",
-      "interactiveTip": "Drag the galaxy mass slider to watch how background starlight bends into an Einstein ring."
-    },
-    {
-      "title": "Ancient Greek Gearwork",
-      "tag": "Ancient Tech",
+      "title": "The Power of Sleep Spindles",
+      "tag": "Neuroscience",
       "difficulty": "Intro",
-      "summary": "Recovered from a shipwreck in 1901, the Antikythera mechanism is a 2,000-year-old bronze analog computer built with dozens of interlocking gears. It predicted eclipses, lunar phases, and the four-year cycle of the ancient Olympic Games.",
-      "interactiveTip": "Spin the virtual hand crank to align the bronze dials with a simulated solar eclipse."
+      "summary": "During non-REM sleep, the brain produces brief bursts of electrical activity known as sleep spindles. These signals help transfer short-term memories into long-term storage while filtering out background noise.",
+      "interactiveTip": "Toggle the sleep stage visualizer to spot when spindles peak."
+    },
+    {
+      "title": "Why Mars Looks Rusty",
+      "tag": "Astronomy",
+      "difficulty": "Medium",
+      "summary": "Mars gets its reddish hue from iron oxide, commonly known as rust, spread widely across its dusty surface. Recent research suggests water-rich iron minerals may have formed under cooler, wetter ancient conditions.",
+      "interactiveTip": "Adjust the mineral composition sliders to compare Martian and Earth dust."
+    },
+    {
+      "title": "How Hash Collisions Happen",
+      "tag": "Computing",
+      "difficulty": "Hard",
+      "summary": "A hash collision occurs when two distinct inputs produce the exact same fixed-length output string. Because virtually infinite inputs map to a finite number of outputs, collisions are mathematically unavoidable.",
+      "interactiveTip": "Test two similar words in the hash generator to watch the outputs shift."
     }
   ],
   "quiz": [
     {
-      "question": "What are the tiny uninsulated gaps along a myelinated axon where nerve signals jump?",
+      "question": "Which brain activity bursts during non-REM sleep help consolidate short-term memories into long-term storage?",
       "options": [
-        "Synaptic clefts",
-        "Nodes of Ranvier",
-        "Dendritic spines",
-        "Golgi bodies"
+        "Alpha waves",
+        "Sleep spindles",
+        "Optic pulses",
+        "Retinal flashes"
       ],
       "answerIndex": 1,
-      "explanation": "Electrical impulses leap between nodes of Ranvier during saltatory conduction, making neural signaling much faster."
+      "explanation": "Sleep spindles are brief electrical bursts in non-REM sleep that assist memory consolidation and block external sounds."
     },
     {
-      "question": "What causes gravitational lensing to bend light from distant galaxies?",
+      "question": "Which chemical compound is primarily responsible for the reddish color of the Martian surface?",
       "options": [
-        "Refraction through thick cosmic dust clouds",
-        "Magnetic fields pushing photons off course",
-        "Curvature of spacetime created by massive objects",
-        "Shockwaves traveling through interstellar gas"
+        "Copper sulfate",
+        "Silicon dioxide",
+        "Iron oxide",
+        "Calcium carbonate"
       ],
       "answerIndex": 2,
-      "explanation": "Massive objects like galaxy clusters warp spacetime, causing passing light rays to follow curved paths."
+      "explanation": "Iron oxide, commonly known as rust, coats the fine dust and rocks across the surface of Mars."
     },
     {
-      "question": "What was the primary purpose of the ancient Antikythera mechanism?",
+      "question": "Which mathematical rule guarantees that a fixed-length hash function must eventually produce collisions?",
       "options": [
-        "Measuring ship speed across open water",
-        "Calculating astronomical positions and eclipses",
-        "Converting seawater into drinkable water",
-        "Encrypting messages with rotating bronze rings"
+        "Pigeonhole principle",
+        "Pythagorean theorem",
+        "Law of cosines",
+        "Fibonacci sequence"
       ],
-      "answerIndex": 1,
-      "explanation": "Its precision bronze gears modeled celestial cycles to predict eclipses, moon phases, and athletic festival dates."
+      "answerIndex": 0,
+      "explanation": "When there are more possible inputs than available output values, the pigeonhole principle ensures at least two inputs share an output."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-01T13:50:43.063Z"
+  "updatedAt": "2027-01-01T17:30:29.086Z"
 }
