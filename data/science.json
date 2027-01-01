@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Neutron Star Density",
-      "tag": "Astrophysics",
+      "title": "Deep-Sea Bioluminescence",
+      "tag": "Marine Bio",
       "difficulty": "Intro",
-      "summary": "Neutron stars are the collapsed cores of massive supergiant stars packed with incredible density. Just a single teaspoon of neutron star material would weigh about a billion tons on Earth.",
-      "interactiveTip": "Drag the density slider to compare a teaspoon of Earth rock with neutron star matter."
+      "summary": "Many deep-sea organisms produce light through a chemical reaction involving a molecule called luciferin and oxygen. They use this natural glow to lure prey, camouflage their silhouettes, or communicate in the pitch-black ocean depths.",
+      "interactiveTip": "Hover over the sea creature cards to preview each species' glow pattern."
     },
     {
-      "title": "Tardigrade Survival Modes",
-      "tag": "Microbiology",
+      "title": "Floating Above Superconductors",
+      "tag": "Physics",
       "difficulty": "Medium",
-      "summary": "When deprived of water, tardigrades curl up and enter a dormant state called cryptobiosis where their metabolism drops drastically. In this tun state, they can withstand extreme temperatures, radiation, and even the vacuum of space.",
-      "interactiveTip": "Toggle the moisture level in the habitat simulator to watch a tardigrade enter cryptobiosis."
+      "summary": "When cooled below a critical temperature, superconductors lose all electrical resistance and expel magnetic fields from their interior. This phenomenon, known as the Meissner effect, allows magnets to float stably above a superconducting track.",
+      "interactiveTip": "Drag the temperature slider downward to trigger magnetic levitation in the simulation."
     },
     {
-      "title": "Quantum Superposition Limits",
-      "tag": "Quantum Physics",
+      "title": "CRISPR Base Editing",
+      "tag": "Genetics",
       "difficulty": "Hard",
-      "summary": "Quantum particles can exist in a linear combination of multiple states until measured, a phenomenon known as superposition. Larger objects lose this behavior almost instantaneously through decoherence as they interact with their surrounding environment.",
-      "interactiveTip": "Switch the particle size dial up to observe how environmental noise triggers wave function collapse."
+      "summary": "Unlike traditional gene-cutting tools that break both strands of DNA, base editors chemically convert one DNA nucleotide letter directly into another. In research settings, this precise technique helps scientists study single-letter genetic variations with fewer unintended changes.",
+      "interactiveTip": "Select a highlighted nucleotide pair in the DNA model to test a single-letter swap."
     }
   ],
   "quiz": [
     {
-      "question": "Which phenomenon explains why the sky appears blue during the day?",
+      "question": "Which molecule reacts with oxygen to produce light in most bioluminescent organisms?",
       "options": [
-        "Rayleigh scattering",
-        "Refraction through ice",
-        "Thermal radiation",
-        "Doppler shift"
+        "Chlorophyll",
+        "Luciferin",
+        "Melanin",
+        "Hemoglobin"
       ],
-      "answerIndex": 0,
-      "explanation": "Air molecules scatter shorter blue wavelengths of sunlight in all directions much more strongly than longer red wavelengths."
+      "answerIndex": 1,
+      "explanation": "Luciferin reacts with oxygen, typically with help from the enzyme luciferase, to release energy as visible light."
     },
     {
-      "question": "What is the chemical symbol for the element tungsten?",
+      "question": "What phenomenon causes a superconductor to expel magnetic fields below its critical temperature?",
       "options": [
-        "Tu",
-        "Tg",
-        "W",
-        "Tn"
+        "Doppler effect",
+        "Photoelectric effect",
+        "Meissner effect",
+        "Coriolis effect"
       ],
       "answerIndex": 2,
-      "explanation": "Tungsten uses the symbol W from its German name, wolfram, which derives from the mineral wolframite."
+      "explanation": "The Meissner effect ejects magnetic field lines from inside a superconductor, enabling stable magnetic levitation."
     },
     {
-      "question": "Which organelle is primarily responsible for producing cellular energy in the form of ATP?",
+      "question": "In a DNA double helix, which base normally pairs with cytosine (C)?",
       "options": [
-        "Ribosome",
-        "Golgi apparatus",
-        "Lysosome",
-        "Mitochondrion"
+        "Adenine (A)",
+        "Thymine (T)",
+        "Uracil (U)",
+        "Guanine (G)"
       ],
       "answerIndex": 3,
-      "explanation": "Mitochondria carry out cellular respiration to convert nutrients into adenosine triphosphate for the cell."
+      "explanation": "Cytosine pairs with guanine via three hydrogen bonds to stabilize the DNA double helix."
     }
   ],
   "category": "science",
-  "updatedAt": "2027-01-01T19:37:42.645Z"
+  "updatedAt": "2027-01-01T23:25:11.579Z"
 }
