@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Europa's Hidden Ocean",
-      "tag": "Space",
+      "title": "Tardigrade Survival Tricks",
+      "tag": "Biology",
       "difficulty": "Intro",
-      "summary": "Jupiter's icy moon Europa likely hides a vast saltwater ocean beneath its frozen crust, holding more water than all of Earth's oceans combined. Tidal flexing caused by Jupiter's immense gravity generates internal heat that keeps the water liquid.",
-      "interactiveTip": "Slide the orbital eccentricity control in the moon simulator to see how tidal heating changes ice thickness."
+      "summary": "Tardigrades enter a dormant state called cryptobiosis to survive extreme temperatures, intense radiation, and the vacuum of space. They shed nearly all their water and produce protective proteins and sugars that stabilize their cells until moisture returns.",
+      "interactiveTip": "Adjust the temperature and moisture sliders to trigger cryptobiosis in the cell simulator."
     },
     {
-      "title": "Bioluminescent Signaling",
-      "tag": "Marine Biology",
+      "title": "Cosmic Lighthouses: Pulsars",
+      "tag": "Astrophysics",
       "difficulty": "Medium",
-      "summary": "Deep-sea creatures generate cold light through a chemical reaction between the compound luciferin and the enzyme luciferase. This adaptation allows organisms to lure prey, startle predators, and communicate in total darkness.",
-      "interactiveTip": "Drag the ocean depth slider to observe which light wavelengths penetrate farthest below the surface."
+      "summary": "Pulsars are rapidly spinning neutron stars that emit focused beams of electromagnetic radiation from their magnetic poles. Because they rotate with remarkable regularity, astronomers use their rhythmic radio pulses like cosmic clocks to test general relativity.",
+      "interactiveTip": "Drag the spin-speed dial to see how a pulsar's beam frequency changes over time."
     },
     {
-      "title": "Quantum Tunneling in Stars",
+      "title": "Quantum Tunneling Explained",
       "tag": "Quantum Physics",
       "difficulty": "Hard",
-      "summary": "The Sun's core is not hot enough for protons to overcome their electrical repulsion through classical motion alone. Instead, protons rely on quantum tunneling—behaving as probability waves—to slip past the energy barrier and undergo nuclear fusion.",
-      "interactiveTip": "Adjust the barrier width in the particle wave lab to watch tunneling probability rise and fall."
+      "summary": "In quantum mechanics, particles behave like probability waves that can pass through energy barriers even without the classical energy needed to climb over them. This phenomenon enables nuclear fusion inside stars and powers ultra-precise tools like scanning tunneling microscopes.",
+      "interactiveTip": "Lower the barrier thickness in the wave widget to watch the transmission probability spike."
     }
   ],
   "quiz": [
     {
-      "question": "Which process primarily keeps the subsurface ocean of Jupiter's moon Europa from freezing solid?",
+      "question": "Which dormant state allows tardigrades to survive extreme dehydration and space exposure?",
       "options": [
-        "Solar radiation",
-        "Tidal flexing from Jupiter",
-        "Atmospheric greenhouse effect",
-        "Surface volcanic vents"
+        "Hibernation",
+        "Cryptobiosis",
+        "Osmosis",
+        "Mitosis"
       ],
       "answerIndex": 1,
-      "explanation": "Jupiter's gravitational pull stretches and compresses Europa along its elliptical orbit, producing frictional heat that keeps the ocean liquid."
+      "explanation": "During cryptobiosis, a tardigrade's metabolism nearly halts while protective molecules shield its cells until water returns."
     },
     {
-      "question": "In most bioluminescent organisms, which molecule reacts with oxygen in the presence of luciferase to produce light?",
+      "question": "What makes a pulsar appear to blink like a lighthouse when observed from Earth?",
       "options": [
-        "Chlorophyll",
-        "Melanin",
-        "Luciferin",
-        "Keratin"
+        "It explodes and reforms every second",
+        "An orbiting planet blocks its light",
+        "Its radiation beams sweep past Earth as it rotates",
+        "Its core cools down and reheats rhythmically"
       ],
       "answerIndex": 2,
-      "explanation": "Luciferin is the light-emitting substrate oxidized in a reaction accelerated by the enzyme luciferase."
+      "explanation": "Pulsars emit steady beams from their magnetic poles, so telescopes detect a pulse each time a beam sweeps across our line of sight."
     },
     {
-      "question": "Which quantum phenomenon allows protons in the Sun's core to fuse despite lacking enough classical thermal energy?",
+      "question": "Which major natural process relies on quantum tunneling to happen inside the Sun's core?",
       "options": [
-        "Quantum tunneling",
-        "Photoelectric effect",
-        "Superconductivity",
-        "Thermal convection"
+        "Nuclear fusion of hydrogen",
+        "Photosynthesis",
+        "Magnetic field reversals",
+        "Solar wind condensation"
       ],
       "answerIndex": 0,
-      "explanation": "Quantum tunneling enables protons to pass through the electrostatic repulsion barrier as probability waves, sustaining stellar fusion."
+      "explanation": "Quantum tunneling lets positively charged protons overcome their electrical repulsion and fuse at lower energies than classical physics would allow."
     }
   ],
   "category": "science",
-  "updatedAt": "2027-01-02T11:24:25.488Z"
+  "updatedAt": "2027-01-02T15:25:24.852Z"
 }
