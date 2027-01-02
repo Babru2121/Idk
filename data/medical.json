@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Proprioception: Your Sixth Sense",
-      "tag": "Neuroscience",
+      "title": "The Vagus Nerve Brake",
+      "tag": "Neuroanatomy",
       "difficulty": "Intro",
-      "summary": "Proprioception is the body's ability to sense its position, motion, and equilibrium without relying on sight. Specialized receptors in your muscles and joints send continuous feedback to the cerebellum to keep movements smooth.",
-      "interactiveTip": "Close your eyes and smoothly touch the tip of your nose with your index finger."
+      "summary": "The vagus nerve acts as a biological brake, sending parasympathetic signals that slow your heart rate during rest. Slow, prolonged exhales stimulate this pathway to help shift the nervous system toward a calmer state.",
+      "interactiveTip": "Toggle the breathing pacer on the diagram to compare heart-rate waves during short versus long exhales."
     },
     {
-      "title": "The Blood-Brain Barrier",
-      "tag": "Anatomy",
+      "title": "Recycling Red Blood Cells",
+      "tag": "Hematology",
       "difficulty": "Medium",
-      "summary": "The blood-brain barrier is a tightly sealed layer of endothelial cells that shields the central nervous system from toxins and pathogens. It selectively permits essential nutrients like oxygen and glucose to cross while blocking most large molecules.",
-      "interactiveTip": "Compare the capillary diagram toggles to inspect tight junctions in brain vessels."
+      "summary": "Mature human red blood cells lack a nucleus and circulate for roughly 120 days before losing flexibility. Specialized macrophages in the spleen break down these aging cells and salvage their iron to build new hemoglobin.",
+      "interactiveTip": "Click the aging erythrocyte node to trace how salvaged iron travels from the spleen back to bone marrow."
     },
     {
-      "title": "How RAAS Regulates Blood Pressure",
+      "title": "Inside the Blood-Brain Barrier",
       "tag": "Physiology",
       "difficulty": "Hard",
-      "summary": "The kidneys help govern long-term blood pressure through the renin-angiotensin-aldosterone system (RAAS). When renal blood flow drops, renin triggers a cascade that produces angiotensin II, narrowing blood vessels and encouraging sodium retention.",
-      "interactiveTip": "Drag the blood pressure slider downward to step through the hormone feedback loop."
+      "summary": "Tight junctions between brain capillary endothelial cells form a selective border that admits essential nutrients like glucose while blocking pathogens. This protective wall also challenges drug developers because many therapeutic molecules are too large to cross it.",
+      "interactiveTip": "Drag the molecule chips onto the capillary gate to test which compounds pass through lipid membranes or transporters."
     }
   ],
   "quiz": [
     {
-      "question": "Which part of the brain primarily integrates proprioceptive signals to coordinate balance and smooth movement?",
+      "question": "Which cranial nerve carries the primary parasympathetic signals that slow heart rate?",
       "options": [
-        "Cerebellum",
-        "Amygdala",
-        "Hippocampus",
-        "Occipital lobe"
+        "Vagus nerve",
+        "Optic nerve",
+        "Trigeminal nerve",
+        "Hypoglossal nerve"
       ],
       "answerIndex": 0,
-      "explanation": "The cerebellum processes feedback from muscles, tendons, and joints to fine-tune posture and coordination."
+      "explanation": "The vagus nerve regulates rest-and-digest activity, including releasing acetylcholine to decrease heart rate."
     },
     {
-      "question": "Which substance readily crosses the blood-brain barrier via specialized transport to fuel neurons?",
+      "question": "Roughly how long does a healthy human red blood cell remain in circulation?",
       "options": [
-        "Large plasma proteins",
-        "Glucose",
-        "Antibodies",
-        "Red blood cells"
-      ],
-      "answerIndex": 1,
-      "explanation": "Dedicated transporter proteins shuttle glucose across the barrier to meet the brain's continuous energy demand."
-    },
-    {
-      "question": "What is the primary direct effect of angiotensin II on blood vessels?",
-      "options": [
-        "It dissolves blood clots",
-        "It triggers vasodilation",
-        "It causes vasoconstriction",
-        "It generates red blood cells"
+        "14 days",
+        "45 days",
+        "120 days",
+        "365 days"
       ],
       "answerIndex": 2,
-      "explanation": "Angiotensin II constricts vascular smooth muscle, which rapidly increases resistance and raises blood pressure."
+      "explanation": "Because mature red blood cells lack a nucleus for self-repair, they wear down after about 120 days and are cleared mainly by the spleen."
+    },
+    {
+      "question": "What cellular feature creates the primary seal of the blood-brain barrier?",
+      "options": [
+        "Myelin sheaths",
+        "Tight junctions",
+        "Synaptic clefts",
+        "Heart valves"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tight junctions bind capillary endothelial cells together so closely that large molecules and most pathogens cannot slip between them."
     }
   ],
   "category": "medical",
-  "updatedAt": "2027-01-01T22:27:04.993Z"
+  "updatedAt": "2027-01-02T02:39:06.130Z"
 }
