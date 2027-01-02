@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "How Your Brain Maps Space",
+      "title": "How Reflex Arcs Bypass the Brain",
       "tag": "Neuroscience",
-      "difficulty": "Medium",
-      "summary": "Specialized neurons called grid cells act like an internal GPS inside the brain's entorhinal cortex. They fire in a repeating hexagonal pattern to help you track distances and navigate new environments.",
-      "interactiveTip": "Sketch a quick map of a familiar room from memory and highlight which landmarks you placed first."
-    },
-    {
-      "title": "Why Neutron Stars Spin So Fast",
-      "tag": "Astrophysics",
-      "difficulty": "Hard",
-      "summary": "When a massive star collapses into a neutron star, its radius shrinks dramatically while preserving most of its angular momentum. Like a figure skater pulling in their arms, this conservation drives some neutron stars to spin hundreds of times per second.",
-      "interactiveTip": "Halve the radius on the spinning disk widget to see its rotation speed quadruple."
-    },
-    {
-      "title": "The Math Behind Nim Strategy",
-      "tag": "Game Theory",
       "difficulty": "Intro",
-      "summary": "In normal-play Nim, where taking the last object wins, optimal strategy relies on the binary XOR sum of the pile sizes, called the nim-sum. Ending your turn with a nim-sum of zero puts you in a mathematically winning position against any legal move.",
-      "interactiveTip": "Open a three-pile match in the mini-game panel and try forcing a zero nim-sum on your first move."
+      "summary": "Simple spinal reflexes let your body pull away from sudden heat or sharp objects in milliseconds. Sensory signals route directly through the spinal cord to motor neurons without waiting for the brain to process the sensation.",
+      "interactiveTip": "Use the reaction-time widget below to test how fast conscious responses are compared to spinal reflexes."
+    },
+    {
+      "title": "Why Astronauts Float in Orbit",
+      "tag": "Space Physics",
+      "difficulty": "Medium",
+      "summary": "Astronauts aboard the International Space Station actually experience about 90% of Earth's surface gravity. They appear weightless because the station moves sideways so rapidly that it continuously falls around the curve of the Earth.",
+      "interactiveTip": "Try raising the velocity slider in the orbital sandbox to find the exact speed needed for steady free-fall."
+    },
+    {
+      "title": "Binary Search Scales Logarithmically",
+      "tag": "Algorithms",
+      "difficulty": "Hard",
+      "summary": "Instead of scanning items one by one, binary search eliminates half of a sorted dataset with every step. This efficiency lets it locate any target among one billion sorted entries in at most 30 comparisons.",
+      "interactiveTip": "Launch the sorted-list guessing game and try matching the optimal logarithmic step count."
     }
   ],
   "quiz": [
     {
-      "question": "Which geometric pattern do grid cells fire in to help the brain map space?",
+      "question": "Which part of the central nervous system processes a simple knee-jerk reflex to maximize speed?",
       "options": [
-        "Square",
-        "Hexagonal",
-        "Triangular",
-        "Circular"
+        "Cerebral cortex",
+        "Spinal cord",
+        "Cerebellum",
+        "Amygdala"
       ],
       "answerIndex": 1,
-      "explanation": "Grid cells fire in a repeating hexagonal lattice that lets the brain efficiently measure distance and direction."
+      "explanation": "Simple reflex arcs connect sensory neurons directly to motor neurons in the spinal cord to bypass slower brain processing."
     },
     {
-      "question": "What physics principle causes a collapsing star to spin faster as its radius shrinks?",
+      "question": "Approximately how strong is Earth's gravity at the altitude of the International Space Station?",
       "options": [
-        "Thermal expansion",
-        "Magnetic repulsion",
-        "Conservation of angular momentum",
-        "Gravitational lensing"
+        "0% of surface gravity",
+        "10% of surface gravity",
+        "50% of surface gravity",
+        "90% of surface gravity"
       ],
-      "answerIndex": 2,
-      "explanation": "Because angular momentum stays constant without external torque, decreasing the radius forces the rotation speed to increase."
+      "answerIndex": 3,
+      "explanation": "Because the ISS orbits relatively close to Earth, astronauts still feel roughly 90% of surface gravity while falling continuously."
     },
     {
-      "question": "In normal-play Nim, what nim-sum should you leave your opponent to hold a winning position?",
+      "question": "What is the maximum number of guesses binary search needs to find any item in a sorted list of 1,000 items?",
       "options": [
-        "0",
-        "1",
-        "2",
-        "Equal to the largest pile"
+        "10",
+        "32",
+        "100",
+        "500"
       ],
       "answerIndex": 0,
-      "explanation": "Any legal move from a zero nim-sum creates a nonzero state, allowing you to reset it back to zero on your next turn."
+      "explanation": "Halving the search space on each step allows 10 binary comparisons to distinguish up to 1,023 distinct sorted items."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-02T01:48:39.866Z"
+  "updatedAt": "2027-01-02T05:33:01.462Z"
 }
