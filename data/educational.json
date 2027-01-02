@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "How Reflex Arcs Bypass the Brain",
-      "tag": "Neuroscience",
+      "title": "Why the Moon Shows One Face",
+      "tag": "Astronomy",
       "difficulty": "Intro",
-      "summary": "Simple spinal reflexes let your body pull away from sudden heat or sharp objects in milliseconds. Sensory signals route directly through the spinal cord to motor neurons without waiting for the brain to process the sensation.",
-      "interactiveTip": "Use the reaction-time widget below to test how fast conscious responses are compared to spinal reflexes."
+      "summary": "Earth's Moon rotates on its axis at the exact same rate it orbits our planet, keeping one hemisphere perpetually facing us. This gravitational synchronization, known as tidal locking, gradually slows a smaller body's spin until its day matches its year.",
+      "interactiveTip": "Drag the rotation slider in the orbit viewer until the Moon's marker locks toward Earth."
     },
     {
-      "title": "Why Astronauts Float in Orbit",
-      "tag": "Space Physics",
+      "title": "Inside the Blood-Brain Barrier",
+      "tag": "Human Biology",
       "difficulty": "Medium",
-      "summary": "Astronauts aboard the International Space Station actually experience about 90% of Earth's surface gravity. They appear weightless because the station moves sideways so rapidly that it continuously falls around the curve of the Earth.",
-      "interactiveTip": "Try raising the velocity slider in the orbital sandbox to find the exact speed needed for steady free-fall."
+      "summary": "The blood-brain barrier is a tightly packed layer of endothelial cells lining the blood vessels inside the brain. It selectively allows essential nutrients like oxygen and glucose to enter while blocking most toxins and pathogens from circulating blood.",
+      "interactiveTip": "Open the permeability demo to test which particle sizes pass across the simulated vessel wall."
     },
     {
-      "title": "Binary Search Scales Logarithmically",
-      "tag": "Algorithms",
+      "title": "Smart Navigation with A* Search",
+      "tag": "Game Algorithms",
       "difficulty": "Hard",
-      "summary": "Instead of scanning items one by one, binary search eliminates half of a sorted dataset with every step. This efficiency lets it locate any target among one billion sorted entries in at most 30 comparisons.",
-      "interactiveTip": "Launch the sorted-list guessing game and try matching the optimal logarithmic step count."
+      "summary": "The A* pathfinding algorithm finds optimal routes across a map by combining the actual distance traveled with an estimated distance remaining to the goal. This heuristic score helps virtual characters avoid wasting time exploring paths leading away from the target.",
+      "interactiveTip": "Draw a maze on the grid widget and compare the tiles checked by A* against Dijkstra's algorithm."
     }
   ],
   "quiz": [
     {
-      "question": "Which part of the central nervous system processes a simple knee-jerk reflex to maximize speed?",
+      "question": "Why does the same side of the Moon always face Earth?",
       "options": [
-        "Cerebral cortex",
-        "Spinal cord",
-        "Cerebellum",
-        "Amygdala"
+        "The Moon does not rotate on its axis at all.",
+        "Its rotational period equals its orbital period.",
+        "Earth's magnetic field freezes the Moon's spin.",
+        "Solar wind pushes only one hemisphere away from Earth."
       ],
       "answerIndex": 1,
-      "explanation": "Simple reflex arcs connect sensory neurons directly to motor neurons in the spinal cord to bypass slower brain processing."
+      "explanation": "Because the Moon completes one rotation on its axis in the same time it completes one orbit around Earth, the same hemisphere always faces us."
     },
     {
-      "question": "Approximately how strong is Earth's gravity at the altitude of the International Space Station?",
+      "question": "Which primary role does the blood-brain barrier serve in human physiology?",
       "options": [
-        "0% of surface gravity",
-        "10% of surface gravity",
-        "50% of surface gravity",
-        "90% of surface gravity"
+        "Pumping oxygenated blood into the cerebral cortex.",
+        "Producing white blood cells inside the skull.",
+        "Selectively filtering substances to protect brain tissue.",
+        "Sending electrical impulses along spinal nerves."
       ],
-      "answerIndex": 3,
-      "explanation": "Because the ISS orbits relatively close to Earth, astronauts still feel roughly 90% of surface gravity while falling continuously."
+      "answerIndex": 2,
+      "explanation": "Tight junctions between endothelial cells act as a selective gatekeeper that lets needed nutrients in while keeping harmful substances out."
     },
     {
-      "question": "What is the maximum number of guesses binary search needs to find any item in a sorted list of 1,000 items?",
+      "question": "In the A* pathfinding algorithm, what does the heuristic function estimate?",
       "options": [
-        "10",
-        "32",
-        "100",
-        "500"
+        "The remaining distance from a node to the goal.",
+        "The total number of walls placed on the map.",
+        "The exact distance already traveled from the start.",
+        "The frame rate required to render the character."
       ],
       "answerIndex": 0,
-      "explanation": "Halving the search space on each step allows 10 binary comparisons to distinguish up to 1,023 distinct sorted items."
+      "explanation": "The heuristic estimates how close a node is to the target so the algorithm can prioritize exploring the most promising paths first."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-02T05:33:01.462Z"
+  "updatedAt": "2027-01-02T09:28:43.102Z"
 }
