@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Pulse Oximetry Basics",
-      "tag": "Diagnostics",
-      "difficulty": "Intro",
-      "summary": "Pulse oximeters shine red and infrared light through your fingertip to estimate how much oxygen your blood carries. Oxygenated hemoglobin absorbs more infrared light while deoxygenated hemoglobin absorbs more red light, allowing the sensor to calculate your SpO2 level.",
-      "interactiveTip": "Toggle the wavelength view to see how light absorption shifts as oxygen saturation changes."
-    },
-    {
-      "title": "The Blood-Brain Barrier",
+      "title": "The Vagus Nerve Superhighway",
       "tag": "Neuroanatomy",
-      "difficulty": "Medium",
-      "summary": "Tightly packed endothelial cells line the brain's blood vessels to form a selective filter called the blood-brain barrier. This protective shield blocks most pathogens and toxins while allowing vital molecules like oxygen and glucose to enter neural tissue.",
-      "interactiveTip": "Drag different molecule types toward the vessel wall to test which ones can cross the barrier."
+      "difficulty": "Intro",
+      "summary": "The vagus nerve (cranial nerve X) stretches from the brainstem down into the abdomen, reaching the heart, lungs, and digestive tract. It drives the parasympathetic nervous system, helping slow the heart rate and promote digestion during calm states.",
+      "interactiveTip": "Inhale for 4 seconds and exhale for 6 seconds to feel how paced breathing stimulates vagal tone."
     },
     {
-      "title": "Drug Elimination Half-Life",
-      "tag": "Pharmacology",
+      "title": "Hemoglobin's Oxygen Handoff",
+      "tag": "Hematology",
+      "difficulty": "Medium",
+      "summary": "Each hemoglobin protein inside a red blood cell can carry up to four oxygen molecules using its iron-containing heme groups. Through cooperative binding, picking up the first oxygen molecule alters the protein's shape, making the remaining three attach much more easily.",
+      "interactiveTip": "Adjust the pH slider on the dissociation curve chart to see how acidity shifts oxygen release."
+    },
+    {
+      "title": "Guarding the Brain's Gates",
+      "tag": "Physiology",
       "difficulty": "Hard",
-      "summary": "A medication's elimination half-life is the time required for its concentration in blood plasma to decrease by fifty percent. With regular dosing, it typically takes about four to five half-lives for a drug to reach steady state or to clear almost completely after stopping.",
-      "interactiveTip": "Slide the dosing interval control to watch how plasma levels stabilize into a steady-state curve."
+      "summary": "The blood-brain barrier consists of tightly sealed endothelial cells lining cerebral capillaries, reinforced by star-shaped support cells called astrocytes. It selectively permits essential molecules like glucose and oxygen to cross while keeping out most pathogens, toxins, and large medications.",
+      "interactiveTip": "Use the molecule filter simulator to test which compounds can pass through the tight junctions."
     }
   ],
   "quiz": [
     {
-      "question": "Which protein inside red blood cells binds to oxygen for transport throughout the body?",
+      "question": "Which cranial nerve primarily regulates the parasympathetic rest-and-digest response across major thoracic and abdominal organs?",
       "options": [
-        "Collagen",
-        "Hemoglobin",
-        "Albumin",
-        "Insulin"
+        "Vagus nerve (CN X)",
+        "Optic nerve (CN II)",
+        "Trigeminal nerve (CN V)",
+        "Hypoglossal nerve (CN XII)"
       ],
-      "answerIndex": 1,
-      "explanation": "Hemoglobin is an iron-containing protein in red blood cells that carries oxygen from the lungs to tissues."
+      "answerIndex": 0,
+      "explanation": "The vagus nerve (CN X) carries parasympathetic fibers from the brainstem to the heart, lungs, and much of the digestive tract."
     },
     {
-      "question": "Which part of the brain is primarily responsible for coordinating balance and fine motor movements?",
+      "question": "How many oxygen molecules can a single fully saturated hemoglobin protein transport?",
       "options": [
-        "Amygdala",
-        "Hippocampus",
-        "Cerebellum",
-        "Hypothalamus"
+        "One",
+        "Two",
+        "Four",
+        "Eight"
       ],
       "answerIndex": 2,
-      "explanation": "The cerebellum processes sensory and motor signals to maintain posture, balance, and smooth movement."
+      "explanation": "Hemoglobin contains four iron-bearing heme groups, allowing one molecule to bind up to four oxygen molecules simultaneously."
     },
     {
-      "question": "After four half-lives have passed since a single intravenous dose, roughly what percentage of the drug remains in the body?",
+      "question": "Which type of glial cell wraps perivascular end-feet around brain capillaries to help support the blood-brain barrier?",
       "options": [
-        "50%",
-        "25%",
-        "12.5%",
-        "6.25%"
+        "Microglia",
+        "Astrocytes",
+        "Schwann cells",
+        "Ependymal cells"
       ],
-      "answerIndex": 3,
-      "explanation": "Each half-life reduces the remaining amount by half, progressing from 50% to 25% to 12.5% and finally 6.25%."
+      "answerIndex": 1,
+      "explanation": "Astrocytes extend end-feet around cerebral blood vessels to help maintain endothelial tight junctions and regulate nutrient transport."
     }
   ],
   "category": "medical",
-  "updatedAt": "2027-01-02T06:36:00.879Z"
+  "updatedAt": "2027-01-02T10:25:35.376Z"
 }
