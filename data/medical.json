@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "The Vagus Nerve Brake",
-      "tag": "Neuroanatomy",
+      "title": "Pulse Oximetry Basics",
+      "tag": "Diagnostics",
       "difficulty": "Intro",
-      "summary": "The vagus nerve acts as a biological brake, sending parasympathetic signals that slow your heart rate during rest. Slow, prolonged exhales stimulate this pathway to help shift the nervous system toward a calmer state.",
-      "interactiveTip": "Toggle the breathing pacer on the diagram to compare heart-rate waves during short versus long exhales."
+      "summary": "Pulse oximeters shine red and infrared light through your fingertip to estimate how much oxygen your blood carries. Oxygenated hemoglobin absorbs more infrared light while deoxygenated hemoglobin absorbs more red light, allowing the sensor to calculate your SpO2 level.",
+      "interactiveTip": "Toggle the wavelength view to see how light absorption shifts as oxygen saturation changes."
     },
     {
-      "title": "Recycling Red Blood Cells",
-      "tag": "Hematology",
+      "title": "The Blood-Brain Barrier",
+      "tag": "Neuroanatomy",
       "difficulty": "Medium",
-      "summary": "Mature human red blood cells lack a nucleus and circulate for roughly 120 days before losing flexibility. Specialized macrophages in the spleen break down these aging cells and salvage their iron to build new hemoglobin.",
-      "interactiveTip": "Click the aging erythrocyte node to trace how salvaged iron travels from the spleen back to bone marrow."
+      "summary": "Tightly packed endothelial cells line the brain's blood vessels to form a selective filter called the blood-brain barrier. This protective shield blocks most pathogens and toxins while allowing vital molecules like oxygen and glucose to enter neural tissue.",
+      "interactiveTip": "Drag different molecule types toward the vessel wall to test which ones can cross the barrier."
     },
     {
-      "title": "Inside the Blood-Brain Barrier",
-      "tag": "Physiology",
+      "title": "Drug Elimination Half-Life",
+      "tag": "Pharmacology",
       "difficulty": "Hard",
-      "summary": "Tight junctions between brain capillary endothelial cells form a selective border that admits essential nutrients like glucose while blocking pathogens. This protective wall also challenges drug developers because many therapeutic molecules are too large to cross it.",
-      "interactiveTip": "Drag the molecule chips onto the capillary gate to test which compounds pass through lipid membranes or transporters."
+      "summary": "A medication's elimination half-life is the time required for its concentration in blood plasma to decrease by fifty percent. With regular dosing, it typically takes about four to five half-lives for a drug to reach steady state or to clear almost completely after stopping.",
+      "interactiveTip": "Slide the dosing interval control to watch how plasma levels stabilize into a steady-state curve."
     }
   ],
   "quiz": [
     {
-      "question": "Which cranial nerve carries the primary parasympathetic signals that slow heart rate?",
+      "question": "Which protein inside red blood cells binds to oxygen for transport throughout the body?",
       "options": [
-        "Vagus nerve",
-        "Optic nerve",
-        "Trigeminal nerve",
-        "Hypoglossal nerve"
-      ],
-      "answerIndex": 0,
-      "explanation": "The vagus nerve regulates rest-and-digest activity, including releasing acetylcholine to decrease heart rate."
-    },
-    {
-      "question": "Roughly how long does a healthy human red blood cell remain in circulation?",
-      "options": [
-        "14 days",
-        "45 days",
-        "120 days",
-        "365 days"
-      ],
-      "answerIndex": 2,
-      "explanation": "Because mature red blood cells lack a nucleus for self-repair, they wear down after about 120 days and are cleared mainly by the spleen."
-    },
-    {
-      "question": "What cellular feature creates the primary seal of the blood-brain barrier?",
-      "options": [
-        "Myelin sheaths",
-        "Tight junctions",
-        "Synaptic clefts",
-        "Heart valves"
+        "Collagen",
+        "Hemoglobin",
+        "Albumin",
+        "Insulin"
       ],
       "answerIndex": 1,
-      "explanation": "Tight junctions bind capillary endothelial cells together so closely that large molecules and most pathogens cannot slip between them."
+      "explanation": "Hemoglobin is an iron-containing protein in red blood cells that carries oxygen from the lungs to tissues."
+    },
+    {
+      "question": "Which part of the brain is primarily responsible for coordinating balance and fine motor movements?",
+      "options": [
+        "Amygdala",
+        "Hippocampus",
+        "Cerebellum",
+        "Hypothalamus"
+      ],
+      "answerIndex": 2,
+      "explanation": "The cerebellum processes sensory and motor signals to maintain posture, balance, and smooth movement."
+    },
+    {
+      "question": "After four half-lives have passed since a single intravenous dose, roughly what percentage of the drug remains in the body?",
+      "options": [
+        "50%",
+        "25%",
+        "12.5%",
+        "6.25%"
+      ],
+      "answerIndex": 3,
+      "explanation": "Each half-life reduces the remaining amount by half, progressing from 50% to 25% to 12.5% and finally 6.25%."
     }
   ],
   "category": "medical",
-  "updatedAt": "2027-01-02T02:39:06.130Z"
+  "updatedAt": "2027-01-02T06:36:00.879Z"
 }
