@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Why 144 Hz Feels Smoother",
-      "tag": "Display Tech",
+      "title": "Guiding Players With Sightlines",
+      "tag": "Level Design",
       "difficulty": "Intro",
-      "summary": "Frame rate (FPS) measures how many images your GPU generates per second, while refresh rate (Hz) measures how often your monitor updates the screen. Pairing high FPS with a matching high-refresh display reduces motion blur and makes fast-paced inputs feel noticeably more responsive.",
-      "interactiveTip": "Toggle the frame-rate comparison slider to compare 30, 60, and 144 FPS motion."
+      "summary": "Game designers use leading lines, warm lighting, and subtle color contrasts to quietly direct players toward objectives without floating arrows. These visual affordances preserve immersion while helping players make instinctive navigation choices.",
+      "interactiveTip": "Toggle the grayscale filter on the preview card to test whether key paths still stand out through lighting alone."
     },
     {
-      "title": "The 20-20-20 Rule for Long Sessions",
-      "tag": "Ergonomics",
+      "title": "Why Frame Pacing Beats Raw FPS",
+      "tag": "Performance",
       "difficulty": "Medium",
-      "summary": "Focusing continuously on a bright monitor reduces blink rate and can lead to digital eye strain during extended gaming sessions. Looking at an object 20 feet away for 20 seconds every 20 minutes helps relax the eye's focusing muscles as a simple preventive habit.",
-      "interactiveTip": "Start the built-in session break timer before launching your next practice drill."
+      "summary": "A steady 60 frames per second delivered at even intervals often feels smoother than an erratic 90 FPS interrupted by micro-stutters. Consistent frame timing prevents jarring jumps in motion and makes split-second inputs much easier to predict.",
+      "interactiveTip": "Move the stutter slider in the frame monitor widget to compare even pacing against uneven spikes."
     },
     {
-      "title": "How Rollback Netcode Beats Lag",
-      "tag": "Networking",
+      "title": "Smart Routing With A* Pathfinding",
+      "tag": "Game AI",
       "difficulty": "Hard",
-      "summary": "Unlike delay-based netcode that pauses gameplay to wait for remote inputs, rollback netcode predicts your opponent's next move so controls stay instant locally. If a late packet reveals a different input, the engine instantly rewinds and resimulates the intervening frames in milliseconds.",
-      "interactiveTip": "Adjust the simulated ping slider in the latency demo to watch prediction corrections in action."
+      "summary": "The A* algorithm finds efficient paths by summing the exact cost traveled so far with an estimated heuristic distance to the target. Because it prioritizes the lowest combined score, non-player characters can detour around obstacles without scanning the entire map.",
+      "interactiveTip": "Drop wall tiles into the grid simulator and watch the shortest path recalculate in real time."
     }
   ],
   "quiz": [
     {
-      "question": "What does a monitor's refresh rate (measured in Hz) represent?",
+      "question": "What is coyote time in platforming game design?",
       "options": [
-        "The maximum resolution the screen can display",
-        "How many times per second the screen updates with a new image",
-        "The total number of colors the panel can produce",
-        "The speed of your internet connection in megabits"
-      ],
-      "answerIndex": 1,
-      "explanation": "Refresh rate in Hertz (Hz) indicates how many complete image refreshes a monitor performs each second."
-    },
-    {
-      "question": "How does rollback netcode handle a delayed input packet from an opponent?",
-      "options": [
-        "It disconnects the player with higher latency",
-        "It freezes both players until the packet arrives",
-        "It predicts the move and resimulates frames if the prediction was wrong",
-        "It lowers the match graphics quality automatically"
-      ],
-      "answerIndex": 2,
-      "explanation": "Rollback netcode keeps local controls responsive by predicting missing inputs and quickly correcting the game state once accurate data arrives."
-    },
-    {
-      "question": "According to the 20-20-20 guideline for reducing eye strain, what should you do every 20 minutes?",
-      "options": [
-        "Look at something 20 feet away for 20 seconds",
-        "Lower screen brightness by 20 percent for 20 minutes",
-        "Sit 20 inches closer to the display for 20 seconds",
-        "Close your eyes for 20 minutes"
+        "A brief window allowing players to jump right after walking off a ledge",
+        "A short invincibility period granted immediately after taking damage",
+        "A speed boost triggered when sliding down a steep slope",
+        "A camera buffer that dampens sudden horizontal turns"
       ],
       "answerIndex": 0,
-      "explanation": "Shifting your gaze to a distance of roughly 20 feet for 20 seconds allows the focusing muscles in your eyes to relax."
+      "explanation": "Named after classic cartoon physics, coyote time forgives slightly late jump presses so controls feel snappy and fair."
+    },
+    {
+      "question": "At a perfectly steady 60 frames per second, approximately how long does each frame last?",
+      "options": [
+        "8.3 milliseconds",
+        "16.7 milliseconds",
+        "33.3 milliseconds",
+        "60.0 milliseconds"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dividing 1,000 milliseconds by 60 frames produces an interval of about 16.67 milliseconds per frame."
+    },
+    {
+      "question": "In the A* pathfinding algorithm, what is the purpose of the heuristic function?",
+      "options": [
+        "It randomizes enemy spawn locations across a level",
+        "It compresses texture files to save video memory",
+        "It estimates the remaining cost from the current node to the goal",
+        "It smooths character animations during sharp turns"
+      ],
+      "answerIndex": 2,
+      "explanation": "The heuristic directs the search toward the destination, allowing the algorithm to skip exploring most dead-end paths."
     }
   ],
   "category": "gaming",
-  "updatedAt": "2027-01-02T12:31:23.742Z"
+  "updatedAt": "2027-01-02T16:26:57.896Z"
 }
