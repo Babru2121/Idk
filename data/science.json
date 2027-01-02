@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Deep-Sea Bioluminescence",
-      "tag": "Marine Bio",
+      "title": "Living Lanterns of the Deep",
+      "tag": "Marine Biology",
       "difficulty": "Intro",
-      "summary": "Many deep-sea organisms produce light through a chemical reaction involving a molecule called luciferin and oxygen. They use this natural glow to lure prey, camouflage their silhouettes, or communicate in the pitch-black ocean depths.",
-      "interactiveTip": "Hover over the sea creature cards to preview each species' glow pattern."
+      "summary": "About three-quarters of deep-sea organisms produce their own light through a chemical reaction involving luciferin and luciferase. Unlike incandescent bulbs, this cold light wastes very little energy as heat, creating a remarkably efficient biological glow.",
+      "interactiveTip": "Drag the depth slider below 200 meters to watch bioluminescent species illuminate the abyss."
     },
     {
-      "title": "Floating Above Superconductors",
-      "tag": "Physics",
+      "title": "Frozen Smoke: Aerogel",
+      "tag": "Materials",
       "difficulty": "Medium",
-      "summary": "When cooled below a critical temperature, superconductors lose all electrical resistance and expel magnetic fields from their interior. This phenomenon, known as the Meissner effect, allows magnets to float stably above a superconducting track.",
-      "interactiveTip": "Drag the temperature slider downward to trigger magnetic levitation in the simulation."
+      "summary": "Silica aerogel is a synthetic porous solid composed of up to 99.8% air by volume, making it one of the lightest solid materials ever created. Because its microscopic pores trap air molecules and limit heat transfer, it serves as an exceptional thermal insulator for spacecraft.",
+      "interactiveTip": "Toggle the thermal camera view to compare aerogel insulation against standard glass."
     },
     {
-      "title": "CRISPR Base Editing",
-      "tag": "Genetics",
+      "title": "The Blood-Brain Barrier",
+      "tag": "Neuroscience",
       "difficulty": "Hard",
-      "summary": "Unlike traditional gene-cutting tools that break both strands of DNA, base editors chemically convert one DNA nucleotide letter directly into another. In research settings, this precise technique helps scientists study single-letter genetic variations with fewer unintended changes.",
-      "interactiveTip": "Select a highlighted nucleotide pair in the DNA model to test a single-letter swap."
+      "summary": "Tightly joined endothelial cells line the brain's capillaries to form a selective barrier that keeps pathogens and toxins out while letting oxygen and glucose enter. This protective shield is a major focus in medical research because many therapeutic molecules cannot easily cross into brain tissue.",
+      "interactiveTip": "Test different molecule sizes in the membrane simulator to see which ones pass through."
     }
   ],
   "quiz": [
     {
-      "question": "Which molecule reacts with oxygen to produce light in most bioluminescent organisms?",
+      "question": "Which chemical compound typically reacts with the enzyme luciferase to produce bioluminescence?",
       "options": [
         "Chlorophyll",
         "Luciferin",
         "Melanin",
-        "Hemoglobin"
+        "Keratin"
       ],
       "answerIndex": 1,
-      "explanation": "Luciferin reacts with oxygen, typically with help from the enzyme luciferase, to release energy as visible light."
+      "explanation": "Luciferin emits visible light when it undergoes oxidation catalyzed by the enzyme luciferase."
     },
     {
-      "question": "What phenomenon causes a superconductor to expel magnetic fields below its critical temperature?",
+      "question": "Why is silica aerogel such an effective thermal insulator?",
       "options": [
-        "Doppler effect",
-        "Photoelectric effect",
-        "Meissner effect",
-        "Coriolis effect"
+        "It reflects 100% of visible light",
+        "Its dense metal core absorbs heat",
+        "Its nanopores trap air and limit heat transfer",
+        "It evaporates slowly when heated"
       ],
       "answerIndex": 2,
-      "explanation": "The Meissner effect ejects magnetic field lines from inside a superconductor, enabling stable magnetic levitation."
+      "explanation": "Aerogel's microscopic pores immobilize air molecules, strongly restricting thermal conduction and convection."
     },
     {
-      "question": "In a DNA double helix, which base normally pairs with cytosine (C)?",
+      "question": "What primary function does the blood-brain barrier perform?",
       "options": [
-        "Adenine (A)",
-        "Thymine (T)",
-        "Uracil (U)",
-        "Guanine (G)"
+        "Generates electrical signals for neurons",
+        "Selectively restricts substances entering brain tissue",
+        "Produces red blood cells inside the skull",
+        "Stores long-term procedural memories"
       ],
-      "answerIndex": 3,
-      "explanation": "Cytosine pairs with guanine via three hydrogen bonds to stabilize the DNA double helix."
+      "answerIndex": 1,
+      "explanation": "Tightly packed endothelial cells protect brain tissue from harmful substances while allowing essential nutrients through."
     }
   ],
   "category": "science",
-  "updatedAt": "2027-01-01T23:25:11.579Z"
+  "updatedAt": "2027-01-02T03:39:17.852Z"
 }
