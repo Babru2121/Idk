@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "The Vagus Nerve Superhighway",
+      "title": "The Vagus Nerve and Rest Mode",
       "tag": "Neuroanatomy",
       "difficulty": "Intro",
-      "summary": "The vagus nerve (cranial nerve X) stretches from the brainstem down into the abdomen, reaching the heart, lungs, and digestive tract. It drives the parasympathetic nervous system, helping slow the heart rate and promote digestion during calm states.",
-      "interactiveTip": "Inhale for 4 seconds and exhale for 6 seconds to feel how paced breathing stimulates vagal tone."
+      "summary": "The vagus nerve (cranial nerve X) is the primary pathway of the parasympathetic nervous system, connecting the brainstem to the heart, lungs, and digestive tract. Signaling along this nerve helps slow the heart rate and supports digestion during periods of rest and recovery.",
+      "interactiveTip": "Highlight cranial nerve X on the anatomy explorer to trace its branches from the neck to the abdomen."
     },
     {
-      "title": "Hemoglobin's Oxygen Handoff",
-      "tag": "Hematology",
+      "title": "How mRNA Vaccines Train Immunity",
+      "tag": "Immunology",
       "difficulty": "Medium",
-      "summary": "Each hemoglobin protein inside a red blood cell can carry up to four oxygen molecules using its iron-containing heme groups. Through cooperative binding, picking up the first oxygen molecule alters the protein's shape, making the remaining three attach much more easily.",
-      "interactiveTip": "Adjust the pH slider on the dissociation curve chart to see how acidity shifts oxygen release."
+      "summary": "mRNA vaccines deliver temporary genetic instructions that prompt cells to build a harmless fragment of a pathogen's protein. Immune cells recognize this target to generate protective antibodies and memory cells before the body naturally breaks down the mRNA.",
+      "interactiveTip": "Use the translation timeline slider to watch ribosomes assemble a viral spike fragment inside a model cell."
     },
     {
-      "title": "Guarding the Brain's Gates",
+      "title": "Starling Forces in Capillary Exchange",
       "tag": "Physiology",
       "difficulty": "Hard",
-      "summary": "The blood-brain barrier consists of tightly sealed endothelial cells lining cerebral capillaries, reinforced by star-shaped support cells called astrocytes. It selectively permits essential molecules like glucose and oxygen to cross while keeping out most pathogens, toxins, and large medications.",
-      "interactiveTip": "Use the molecule filter simulator to test which compounds can pass through the tight junctions."
+      "summary": "Fluid movement across capillary walls is governed by the balance between hydrostatic pressure pushing fluid outward and oncotic pressure drawing fluid inward. Drops in plasma albumin or spikes in venous pressure disrupt this equilibrium and can result in tissue edema.",
+      "interactiveTip": "Adjust the arterial and oncotic pressure sliders in the microcirculation lab to observe net fluid filtration."
     }
   ],
   "quiz": [
     {
-      "question": "Which cranial nerve primarily regulates the parasympathetic rest-and-digest response across major thoracic and abdominal organs?",
+      "question": "Which chamber of the human heart pumps oxygenated blood directly into the aorta?",
       "options": [
-        "Vagus nerve (CN X)",
-        "Optic nerve (CN II)",
-        "Trigeminal nerve (CN V)",
-        "Hypoglossal nerve (CN XII)"
+        "Right atrium",
+        "Right ventricle",
+        "Left atrium",
+        "Left ventricle"
+      ],
+      "answerIndex": 3,
+      "explanation": "The left ventricle has the thickest muscular wall to generate enough pressure to pump oxygen-rich blood throughout systemic circulation."
+    },
+    {
+      "question": "Which type of white blood cell differentiates into plasma cells that produce antibodies?",
+      "options": [
+        "B lymphocytes",
+        "Neutrophils",
+        "Basophils",
+        "Eosinophils"
       ],
       "answerIndex": 0,
-      "explanation": "The vagus nerve (CN X) carries parasympathetic fibers from the brainstem to the heart, lungs, and much of the digestive tract."
+      "explanation": "Activated B lymphocytes mature into plasma cells that secrete antigen-specific antibodies to help neutralize pathogens."
     },
     {
-      "question": "How many oxygen molecules can a single fully saturated hemoglobin protein transport?",
+      "question": "Which mineral sits at the center of each heme group in hemoglobin to bind oxygen?",
       "options": [
-        "One",
-        "Two",
-        "Four",
-        "Eight"
-      ],
-      "answerIndex": 2,
-      "explanation": "Hemoglobin contains four iron-bearing heme groups, allowing one molecule to bind up to four oxygen molecules simultaneously."
-    },
-    {
-      "question": "Which type of glial cell wraps perivascular end-feet around brain capillaries to help support the blood-brain barrier?",
-      "options": [
-        "Microglia",
-        "Astrocytes",
-        "Schwann cells",
-        "Ependymal cells"
+        "Calcium",
+        "Iron",
+        "Potassium",
+        "Sodium"
       ],
       "answerIndex": 1,
-      "explanation": "Astrocytes extend end-feet around cerebral blood vessels to help maintain endothelial tight junctions and regulate nutrient transport."
+      "explanation": "Each hemoglobin molecule contains four iron-bearing heme groups that reversibly bind oxygen molecules for transport in the blood."
     }
   ],
   "category": "medical",
-  "updatedAt": "2027-01-02T10:25:35.376Z"
+  "updatedAt": "2027-01-02T14:27:23.961Z"
 }
