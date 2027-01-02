@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Venus Spins Backward",
-      "tag": "Astronomy",
-      "difficulty": "Intro",
-      "summary": "Unlike most planets in our solar system, Venus exhibits retrograde rotation and spins clockwise when viewed from above the North Pole. Because it rotates so slowly, a single sidereal day on Venus lasts about 243 Earth days, which is longer than its 225-day orbital year.",
-      "interactiveTip": "Use the planetary orbit slider to compare the length of one day and one year across the inner planets."
-    },
-    {
-      "title": "Synaptic Signal Relay",
-      "tag": "Neurobiology",
+      "title": "How Your Brain Maps Space",
+      "tag": "Neuroscience",
       "difficulty": "Medium",
-      "summary": "Neurons transmit information rapidly using electrical impulses that travel down the axon to reach a microscopic junction called a synapse. At this gap, the impulse triggers the release of chemical neurotransmitters that bind to receptors on the neighboring cell.",
-      "interactiveTip": "Click the neuron diagram to animate an electrical signal crossing the synaptic cleft."
+      "summary": "Specialized neurons called grid cells act like an internal GPS inside the brain's entorhinal cortex. They fire in a repeating hexagonal pattern to help you track distances and navigate new environments.",
+      "interactiveTip": "Sketch a quick map of a familiar room from memory and highlight which landmarks you placed first."
     },
     {
-      "title": "Memory-Saving Bloom Filters",
-      "tag": "Computer Science",
+      "title": "Why Neutron Stars Spin So Fast",
+      "tag": "Astrophysics",
       "difficulty": "Hard",
-      "summary": "A standard Bloom filter is a compact, probabilistic data structure used to test whether an item is part of a set without storing the items themselves. It can occasionally produce false positives, but it never produces false negatives, making it ideal for fast web caching and spell checkers.",
-      "interactiveTip": "Test adding words to the bit-array sandbox to see how hash collisions create false positives."
+      "summary": "When a massive star collapses into a neutron star, its radius shrinks dramatically while preserving most of its angular momentum. Like a figure skater pulling in their arms, this conservation drives some neutron stars to spin hundreds of times per second.",
+      "interactiveTip": "Halve the radius on the spinning disk widget to see its rotation speed quadruple."
+    },
+    {
+      "title": "The Math Behind Nim Strategy",
+      "tag": "Game Theory",
+      "difficulty": "Intro",
+      "summary": "In normal-play Nim, where taking the last object wins, optimal strategy relies on the binary XOR sum of the pile sizes, called the nim-sum. Ending your turn with a nim-sum of zero puts you in a mathematically winning position against any legal move.",
+      "interactiveTip": "Open a three-pile match in the mini-game panel and try forcing a zero nim-sum on your first move."
     }
   ],
   "quiz": [
     {
-      "question": "Which inner planet rotates clockwise (retrograde) and has a day longer than its year?",
+      "question": "Which geometric pattern do grid cells fire in to help the brain map space?",
       "options": [
-        "Mercury",
-        "Venus",
-        "Earth",
-        "Mars"
+        "Square",
+        "Hexagonal",
+        "Triangular",
+        "Circular"
       ],
       "answerIndex": 1,
-      "explanation": "Venus spins slowly in the opposite direction to most planets, completing one rotation in 243 Earth days while orbiting the Sun in 225 days."
+      "explanation": "Grid cells fire in a repeating hexagonal lattice that lets the brain efficiently measure distance and direction."
     },
     {
-      "question": "What is the microscopic gap where neurotransmitters carry signals from one neuron to another?",
+      "question": "What physics principle causes a collapsing star to spin faster as its radius shrinks?",
       "options": [
-        "Axon",
-        "Myelin",
-        "Synapse",
-        "Nucleus"
+        "Thermal expansion",
+        "Magnetic repulsion",
+        "Conservation of angular momentum",
+        "Gravitational lensing"
       ],
       "answerIndex": 2,
-      "explanation": "The synapse is the junction where chemical messengers bridge the space between the sending neuron and the receiving cell."
+      "explanation": "Because angular momentum stays constant without external torque, decreasing the radius forces the rotation speed to increase."
     },
     {
-      "question": "In a standard Bloom filter, which query result is mathematically guaranteed to be correct?",
+      "question": "In normal-play Nim, what nim-sum should you leave your opponent to hold a winning position?",
       "options": [
-        "The element is definitely in the set",
-        "The element was added most recently",
-        "The element appears exactly twice",
-        "The element is definitely not in the set"
+        "0",
+        "1",
+        "2",
+        "Equal to the largest pile"
       ],
-      "answerIndex": 3,
-      "explanation": "A standard Bloom filter never allows false negatives, so a negative result confirms the item was never inserted."
+      "answerIndex": 0,
+      "explanation": "Any legal move from a zero nim-sum creates a nonzero state, allowing you to reset it back to zero on your next turn."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-01T21:26:57.741Z"
+  "updatedAt": "2027-01-02T01:48:39.866Z"
 }
