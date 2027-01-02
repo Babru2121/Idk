@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Why the Moon Shows One Face",
-      "tag": "Astronomy",
-      "difficulty": "Intro",
-      "summary": "Earth's Moon rotates on its axis at the exact same rate it orbits our planet, keeping one hemisphere perpetually facing us. This gravitational synchronization, known as tidal locking, gradually slows a smaller body's spin until its day matches its year.",
-      "interactiveTip": "Drag the rotation slider in the orbit viewer until the Moon's marker locks toward Earth."
-    },
-    {
-      "title": "Inside the Blood-Brain Barrier",
-      "tag": "Human Biology",
+      "title": "How mRNA Teaches Cells",
+      "tag": "Cell Biology",
       "difficulty": "Medium",
-      "summary": "The blood-brain barrier is a tightly packed layer of endothelial cells lining the blood vessels inside the brain. It selectively allows essential nutrients like oxygen and glucose to enter while blocking most toxins and pathogens from circulating blood.",
-      "interactiveTip": "Open the permeability demo to test which particle sizes pass across the simulated vessel wall."
+      "summary": "Messenger RNA carries temporary instructions that tell your cells to construct a single harmless protein fragment. This trains the immune system to recognize and remember a target without introducing a live pathogen.",
+      "interactiveTip": "Step through the ribosome diagram to watch three-letter codons match with amino acids."
     },
     {
-      "title": "Smart Navigation with A* Search",
-      "tag": "Game Algorithms",
+      "title": "Self-Healing Roman Concrete",
+      "tag": "Ancient Tech",
+      "difficulty": "Intro",
+      "summary": "Roman engineers used a hot-mixing technique with quicklime that left tiny reactive mineral pockets inside their concrete. When water seeps into microscopic fractures, the calcium dissolves and recrystallizes to seal the gap.",
+      "interactiveTip": "Drag the weathering slider to observe how water triggers mineral growth inside a crack."
+    },
+    {
+      "title": "Why Pulsar Clocks Keep Time",
+      "tag": "Astrophysics",
       "difficulty": "Hard",
-      "summary": "The A* pathfinding algorithm finds optimal routes across a map by combining the actual distance traveled with an estimated distance remaining to the goal. This heuristic score helps virtual characters avoid wasting time exploring paths leading away from the target.",
-      "interactiveTip": "Draw a maze on the grid widget and compare the tiles checked by A* against Dijkstra's algorithm."
+      "summary": "Millisecond pulsars are rapidly spinning neutron stars that sweep narrow beams of radiation across space like cosmic lighthouses. Rotating hundreds of times per second, their long-term timing stability rivals modern atomic clocks.",
+      "interactiveTip": "Adjust the spin-rate control to compare a pulsar pulse signal with a standard metronome."
     }
   ],
   "quiz": [
     {
-      "question": "Why does the same side of the Moon always face Earth?",
+      "question": "What role do ribosomes play when processing messenger RNA (mRNA)?",
       "options": [
-        "The Moon does not rotate on its axis at all.",
-        "Its rotational period equals its orbital period.",
-        "Earth's magnetic field freezes the Moon's spin.",
-        "Solar wind pushes only one hemisphere away from Earth."
+        "They break down damaged DNA strands",
+        "They read mRNA codons to assemble amino acids into proteins",
+        "They transport oxygen across the cell membrane",
+        "They archive long-term immune memory inside the nucleus"
       ],
       "answerIndex": 1,
-      "explanation": "Because the Moon completes one rotation on its axis in the same time it completes one orbit around Earth, the same hemisphere always faces us."
+      "explanation": "Ribosomes act as cellular builders that translate mRNA sequences into chains of amino acids to form proteins."
     },
     {
-      "question": "Which primary role does the blood-brain barrier serve in human physiology?",
+      "question": "Which feature helps ancient Roman concrete seal small cracks automatically?",
       "options": [
-        "Pumping oxygenated blood into the cerebral cortex.",
-        "Producing white blood cells inside the skull.",
-        "Selectively filtering substances to protect brain tissue.",
-        "Sending electrical impulses along spinal nerves."
+        "Steel rebar brushed with olive oil",
+        "Hollow volcanic glass fibers",
+        "Reactive lime pockets that recrystallize when exposed to water",
+        "Alternating sheets of compressed marble dust"
       ],
       "answerIndex": 2,
-      "explanation": "Tight junctions between endothelial cells act as a selective gatekeeper that lets needed nutrients in while keeping harmful substances out."
+      "explanation": "Hot-mixed lime clasts react with incoming water to produce new calcium-rich minerals that bridge and close fractures."
     },
     {
-      "question": "In the A* pathfinding algorithm, what does the heuristic function estimate?",
+      "question": "Which type of cosmic object generates the regular pulses detected from a pulsar?",
       "options": [
-        "The remaining distance from a node to the goal.",
-        "The total number of walls placed on the map.",
-        "The exact distance already traveled from the start.",
-        "The frame rate required to render the character."
+        "A rapidly spinning neutron star",
+        "A newly formed gas giant planet",
+        "An active short-period comet",
+        "A distant reflective asteroid belt"
       ],
       "answerIndex": 0,
-      "explanation": "The heuristic estimates how close a node is to the target so the algorithm can prioritize exploring the most promising paths first."
+      "explanation": "Pulsars are strongly magnetized neutron stars whose radiation beams sweep past Earth as they rapidly rotate."
     }
   ],
   "category": "educational",
-  "updatedAt": "2027-01-02T09:28:43.102Z"
+  "updatedAt": "2027-01-02T13:40:45.533Z"
 }
