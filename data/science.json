@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Venus Spins in Reverse",
-      "tag": "Astronomy",
+      "title": "Europa's Hidden Ocean",
+      "tag": "Space",
       "difficulty": "Intro",
-      "summary": "Unlike most planets in our solar system, Venus spins clockwise on its axis, meaning the Sun rises in the west and sets in the east. It rotates so slowly that one full spin takes longer than its entire orbit around the Sun.",
-      "interactiveTip": "Spin the 3D solar system model and toggle the rotation arrows to compare planetary directions."
+      "summary": "Jupiter's icy moon Europa likely hides a vast saltwater ocean beneath its frozen crust, holding more water than all of Earth's oceans combined. Tidal flexing caused by Jupiter's immense gravity generates internal heat that keeps the water liquid.",
+      "interactiveTip": "Slide the orbital eccentricity control in the moon simulator to see how tidal heating changes ice thickness."
     },
     {
-      "title": "Speeding Up Nerve Signals",
-      "tag": "Neuroscience",
+      "title": "Bioluminescent Signaling",
+      "tag": "Marine Biology",
       "difficulty": "Medium",
-      "summary": "Many human nerve fibers are wrapped in a fatty insulating layer called myelin that keeps electrical signals from dissipating. This allows impulses to jump rapidly between tiny gaps known as nodes of Ranvier, boosting transmission speed by up to 100 times.",
-      "interactiveTip": "Toggle the myelin layer on and off in the neuron simulator to race two electrical signals."
+      "summary": "Deep-sea creatures generate cold light through a chemical reaction between the compound luciferin and the enzyme luciferase. This adaptation allows organisms to lure prey, startle predators, and communicate in total darkness.",
+      "interactiveTip": "Drag the ocean depth slider to observe which light wavelengths penetrate farthest below the surface."
     },
     {
-      "title": "Fluids That Climb Walls",
+      "title": "Quantum Tunneling in Stars",
       "tag": "Quantum Physics",
       "difficulty": "Hard",
-      "summary": "When liquid helium-4 is cooled below 2.17 Kelvin, it becomes a superfluid with zero viscosity and extraordinarily high thermal conductivity. Without internal friction to stop it, the liquid forms a thin film that can creep up the walls of an open container.",
-      "interactiveTip": "Slide the temperature control below 2.2 K in the phase lab to observe frictionless flow."
+      "summary": "The Sun's core is not hot enough for protons to overcome their electrical repulsion through classical motion alone. Instead, protons rely on quantum tunneling—behaving as probability waves—to slip past the energy barrier and undergo nuclear fusion.",
+      "interactiveTip": "Adjust the barrier width in the particle wave lab to watch tunneling probability rise and fall."
     }
   ],
   "quiz": [
     {
-      "question": "Which planet rotates so slowly that one full spin on its axis takes longer than its entire year?",
+      "question": "Which process primarily keeps the subsurface ocean of Jupiter's moon Europa from freezing solid?",
       "options": [
-        "Mercury",
-        "Venus",
-        "Mars",
-        "Neptune"
+        "Solar radiation",
+        "Tidal flexing from Jupiter",
+        "Atmospheric greenhouse effect",
+        "Surface volcanic vents"
       ],
       "answerIndex": 1,
-      "explanation": "Venus takes about 243 Earth days to complete one rotation on its axis, compared to roughly 225 Earth days to orbit the Sun."
+      "explanation": "Jupiter's gravitational pull stretches and compresses Europa along its elliptical orbit, producing frictional heat that keeps the ocean liquid."
     },
     {
-      "question": "What is the primary educational role of the myelin sheath surrounding many axons?",
+      "question": "In most bioluminescent organisms, which molecule reacts with oxygen in the presence of luciferase to produce light?",
       "options": [
-        "Producing neurotransmitters",
-        "Generating red blood cells",
-        "Insulating fibers to speed up electrical impulses",
-        "Breaking down cellular waste"
+        "Chlorophyll",
+        "Melanin",
+        "Luciferin",
+        "Keratin"
       ],
       "answerIndex": 2,
-      "explanation": "Myelin insulates axons so electrical signals can jump between gaps, dramatically increasing conduction velocity."
+      "explanation": "Luciferin is the light-emitting substrate oxidized in a reaction accelerated by the enzyme luciferase."
     },
     {
-      "question": "What happens when a gas receives enough energy to transform into a plasma?",
+      "question": "Which quantum phenomenon allows protons in the Sun's core to fuse despite lacking enough classical thermal energy?",
       "options": [
-        "Its atoms lock into a rigid crystal",
-        "Its atoms lose electrons, forming ions and free electrons",
-        "Its molecules cool to absolute zero",
-        "Its electrical conductivity drops to zero"
+        "Quantum tunneling",
+        "Photoelectric effect",
+        "Superconductivity",
+        "Thermal convection"
       ],
-      "answerIndex": 1,
-      "explanation": "Adding sufficient energy strips electrons from gas atoms, creating an electrically conductive mix of positive ions and free electrons."
+      "answerIndex": 0,
+      "explanation": "Quantum tunneling enables protons to pass through the electrostatic repulsion barrier as probability waves, sustaining stellar fusion."
     }
   ],
   "category": "science",
-  "updatedAt": "2027-01-02T07:43:55.776Z"
+  "updatedAt": "2027-01-02T11:24:25.488Z"
 }
