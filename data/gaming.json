@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "The Secret of Coyote Time",
-      "tag": "Game Feel",
+      "title": "Why 144 Hz Feels Smoother",
+      "tag": "Display Tech",
       "difficulty": "Intro",
-      "summary": "Many platformers secretly let players jump for a few milliseconds after walking off a ledge. Named after classic cartoons, this grace period makes controls feel much more responsive and fair.",
-      "interactiveTip": "Toggle the grace-window timer in the mini-jump challenge to feel the difference."
+      "summary": "Frame rate (FPS) measures how many images your GPU generates per second, while refresh rate (Hz) measures how often your monitor updates the screen. Pairing high FPS with a matching high-refresh display reduces motion blur and makes fast-paced inputs feel noticeably more responsive.",
+      "interactiveTip": "Toggle the frame-rate comparison slider to compare 30, 60, and 144 FPS motion."
     },
     {
-      "title": "Procedural World Seeds",
-      "tag": "Algorithms",
+      "title": "The 20-20-20 Rule for Long Sessions",
+      "tag": "Ergonomics",
       "difficulty": "Medium",
-      "summary": "Rather than sculpting every mountain by hand, sandbox games use mathematical noise functions to build vast landscapes on the fly. Sharing a single numeric seed allows another player's computer to recreate the exact same world.",
-      "interactiveTip": "Type a custom seed value into the grid sandbox to generate a repeatable map."
+      "summary": "Focusing continuously on a bright monitor reduces blink rate and can lead to digital eye strain during extended gaming sessions. Looking at an object 20 feet away for 20 seconds every 20 minutes helps relax the eye's focusing muscles as a simple preventive habit.",
+      "interactiveTip": "Start the built-in session break timer before launching your next practice drill."
     },
     {
-      "title": "How Rollback Netcode Works",
-      "tag": "Netcode",
+      "title": "How Rollback Netcode Beats Lag",
+      "tag": "Networking",
       "difficulty": "Hard",
-      "summary": "Fast-paced fighting games stay smooth online by predicting an opponent's next move locally instead of waiting for network packets. If the actual input arrives differently, the engine rewinds a few frames and replays them instantaneously.",
-      "interactiveTip": "Move the latency slider up to compare standard input delay against rollback smoothing."
+      "summary": "Unlike delay-based netcode that pauses gameplay to wait for remote inputs, rollback netcode predicts your opponent's next move so controls stay instant locally. If a late packet reveals a different input, the engine instantly rewinds and resimulates the intervening frames in milliseconds.",
+      "interactiveTip": "Adjust the simulated ping slider in the latency demo to watch prediction corrections in action."
     }
   ],
   "quiz": [
     {
-      "question": "In platforming games, what does the technique known as \"coyote time\" allow players to do?",
+      "question": "What does a monitor's refresh rate (measured in Hz) represent?",
       "options": [
-        "Jump briefly after walking off a ledge",
-        "Sprint faster across flat terrain",
-        "Pause the game during boss attacks",
-        "Respawn without losing collected items"
+        "The maximum resolution the screen can display",
+        "How many times per second the screen updates with a new image",
+        "The total number of colors the panel can produce",
+        "The speed of your internet connection in megabits"
+      ],
+      "answerIndex": 1,
+      "explanation": "Refresh rate in Hertz (Hz) indicates how many complete image refreshes a monitor performs each second."
+    },
+    {
+      "question": "How does rollback netcode handle a delayed input packet from an opponent?",
+      "options": [
+        "It disconnects the player with higher latency",
+        "It freezes both players until the packet arrives",
+        "It predicts the move and resimulates frames if the prediction was wrong",
+        "It lowers the match graphics quality automatically"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rollback netcode keeps local controls responsive by predicting missing inputs and quickly correcting the game state once accurate data arrives."
+    },
+    {
+      "question": "According to the 20-20-20 guideline for reducing eye strain, what should you do every 20 minutes?",
+      "options": [
+        "Look at something 20 feet away for 20 seconds",
+        "Lower screen brightness by 20 percent for 20 minutes",
+        "Sit 20 inches closer to the display for 20 seconds",
+        "Close your eyes for 20 minutes"
       ],
       "answerIndex": 0,
-      "explanation": "Coyote time grants a tiny grace window of a few frames after leaving a platform so jumping feels forgiving and responsive."
-    },
-    {
-      "question": "Why can two players generate the exact same procedural game world just by sharing a numeric \"seed\"?",
-      "options": [
-        "The seed downloads a compressed copy from the host",
-        "The seed starts the same deterministic math sequence",
-        "The seed locks the display frame rate to 60 FPS",
-        "The seed turns off environmental weather effects"
-      ],
-      "answerIndex": 1,
-      "explanation": "A seed initializes a pseudo-random number generator so both computers calculate identical terrain coordinates locally."
-    },
-    {
-      "question": "What is the primary purpose of Level of Detail (LOD) scaling in 3D video games?",
-      "options": [
-        "To adjust enemy difficulty as players advance",
-        "To swap distant objects for simpler models to save performance",
-        "To balance background music with dialogue volume",
-        "To shrink the file size of saved player progress"
-      ],
-      "answerIndex": 1,
-      "explanation": "Drawing fewer polygons on faraway scenery lowers graphics processor workload while keeping nearby objects crisp."
+      "explanation": "Shifting your gaze to a distance of roughly 20 feet for 20 seconds allows the focusing muscles in your eyes to relax."
     }
   ],
   "category": "gaming",
-  "updatedAt": "2027-01-02T08:34:51.401Z"
+  "updatedAt": "2027-01-02T12:31:23.742Z"
 }
