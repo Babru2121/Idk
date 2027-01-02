@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Living Lanterns of the Deep",
-      "tag": "Marine Biology",
+      "title": "Venus Spins in Reverse",
+      "tag": "Astronomy",
       "difficulty": "Intro",
-      "summary": "About three-quarters of deep-sea organisms produce their own light through a chemical reaction involving luciferin and luciferase. Unlike incandescent bulbs, this cold light wastes very little energy as heat, creating a remarkably efficient biological glow.",
-      "interactiveTip": "Drag the depth slider below 200 meters to watch bioluminescent species illuminate the abyss."
+      "summary": "Unlike most planets in our solar system, Venus spins clockwise on its axis, meaning the Sun rises in the west and sets in the east. It rotates so slowly that one full spin takes longer than its entire orbit around the Sun.",
+      "interactiveTip": "Spin the 3D solar system model and toggle the rotation arrows to compare planetary directions."
     },
     {
-      "title": "Frozen Smoke: Aerogel",
-      "tag": "Materials",
-      "difficulty": "Medium",
-      "summary": "Silica aerogel is a synthetic porous solid composed of up to 99.8% air by volume, making it one of the lightest solid materials ever created. Because its microscopic pores trap air molecules and limit heat transfer, it serves as an exceptional thermal insulator for spacecraft.",
-      "interactiveTip": "Toggle the thermal camera view to compare aerogel insulation against standard glass."
-    },
-    {
-      "title": "The Blood-Brain Barrier",
+      "title": "Speeding Up Nerve Signals",
       "tag": "Neuroscience",
+      "difficulty": "Medium",
+      "summary": "Many human nerve fibers are wrapped in a fatty insulating layer called myelin that keeps electrical signals from dissipating. This allows impulses to jump rapidly between tiny gaps known as nodes of Ranvier, boosting transmission speed by up to 100 times.",
+      "interactiveTip": "Toggle the myelin layer on and off in the neuron simulator to race two electrical signals."
+    },
+    {
+      "title": "Fluids That Climb Walls",
+      "tag": "Quantum Physics",
       "difficulty": "Hard",
-      "summary": "Tightly joined endothelial cells line the brain's capillaries to form a selective barrier that keeps pathogens and toxins out while letting oxygen and glucose enter. This protective shield is a major focus in medical research because many therapeutic molecules cannot easily cross into brain tissue.",
-      "interactiveTip": "Test different molecule sizes in the membrane simulator to see which ones pass through."
+      "summary": "When liquid helium-4 is cooled below 2.17 Kelvin, it becomes a superfluid with zero viscosity and extraordinarily high thermal conductivity. Without internal friction to stop it, the liquid forms a thin film that can creep up the walls of an open container.",
+      "interactiveTip": "Slide the temperature control below 2.2 K in the phase lab to observe frictionless flow."
     }
   ],
   "quiz": [
     {
-      "question": "Which chemical compound typically reacts with the enzyme luciferase to produce bioluminescence?",
+      "question": "Which planet rotates so slowly that one full spin on its axis takes longer than its entire year?",
       "options": [
-        "Chlorophyll",
-        "Luciferin",
-        "Melanin",
-        "Keratin"
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Neptune"
       ],
       "answerIndex": 1,
-      "explanation": "Luciferin emits visible light when it undergoes oxidation catalyzed by the enzyme luciferase."
+      "explanation": "Venus takes about 243 Earth days to complete one rotation on its axis, compared to roughly 225 Earth days to orbit the Sun."
     },
     {
-      "question": "Why is silica aerogel such an effective thermal insulator?",
+      "question": "What is the primary educational role of the myelin sheath surrounding many axons?",
       "options": [
-        "It reflects 100% of visible light",
-        "Its dense metal core absorbs heat",
-        "Its nanopores trap air and limit heat transfer",
-        "It evaporates slowly when heated"
+        "Producing neurotransmitters",
+        "Generating red blood cells",
+        "Insulating fibers to speed up electrical impulses",
+        "Breaking down cellular waste"
       ],
       "answerIndex": 2,
-      "explanation": "Aerogel's microscopic pores immobilize air molecules, strongly restricting thermal conduction and convection."
+      "explanation": "Myelin insulates axons so electrical signals can jump between gaps, dramatically increasing conduction velocity."
     },
     {
-      "question": "What primary function does the blood-brain barrier perform?",
+      "question": "What happens when a gas receives enough energy to transform into a plasma?",
       "options": [
-        "Generates electrical signals for neurons",
-        "Selectively restricts substances entering brain tissue",
-        "Produces red blood cells inside the skull",
-        "Stores long-term procedural memories"
+        "Its atoms lock into a rigid crystal",
+        "Its atoms lose electrons, forming ions and free electrons",
+        "Its molecules cool to absolute zero",
+        "Its electrical conductivity drops to zero"
       ],
       "answerIndex": 1,
-      "explanation": "Tightly packed endothelial cells protect brain tissue from harmful substances while allowing essential nutrients through."
+      "explanation": "Adding sufficient energy strips electrons from gas atoms, creating an electrically conductive mix of positive ions and free electrons."
     }
   ],
   "category": "science",
-  "updatedAt": "2027-01-02T03:39:17.852Z"
+  "updatedAt": "2027-01-02T07:43:55.776Z"
 }
