@@ -1,62 +1,62 @@
 {
   "updates": [
     {
-      "title": "Frame Rate vs. Refresh Rate",
-      "tag": "Display Tech",
-      "difficulty": "Intro",
-      "summary": "Frame rate (FPS) measures how many unique images your GPU generates each second, while refresh rate (Hz) measures how often your monitor updates the screen. Syncing these two values reduces screen tearing and delivers smoother motion during fast-paced gameplay.",
-      "interactiveTip": "Toggle the FPS preview widget to compare 30, 60, and 120 frames per second side by side."
-    },
-    {
-      "title": "Why Coyote Time Feels Great",
-      "tag": "Game Design",
+      "title": "Why Higher Frame Rates Feel Snappier",
+      "tag": "Performance",
       "difficulty": "Medium",
-      "summary": "Named after classic cartoon physics, coyote time gives players a brief grace window—usually 80 to 150 milliseconds—to jump right after stepping off a ledge. Designers often pair it with jump buffering so controls feel crisp and forgiving instead of frustrating.",
-      "interactiveTip": "Drag the grace-window slider in the mini platformer demo to test how ledge timing changes."
+      "summary": "Higher frame rates reduce the time between pressing a button and seeing the resulting movement on screen. Even on a standard 60Hz display, rendering extra frames can lower input latency and sharpen responsiveness.",
+      "interactiveTip": "Toggle the frame-rate simulator widget to compare 30, 60, and 120 FPS motion smoothness."
     },
     {
-      "title": "How Rollback Netcode Works",
-      "tag": "Networking",
+      "title": "Building Worlds With Noise",
+      "tag": "Game Dev",
       "difficulty": "Hard",
-      "summary": "Rather than pausing a match to wait for delayed remote inputs, rollback netcode predicts an opponent's next move and runs frames locally right away. When the true packet arrives, the engine instantly rewinds, applies the correction, and resimulates forward within a single frame.",
-      "interactiveTip": "Raise the simulated ping slider to 100 ms in the sandbox to watch prediction corrections occur."
+      "summary": "Many open-world games generate mountains, caves, and islands using Perlin or Simplex noise algorithms instead of hand-placing every tile. This mathematical approach produces vast, varied maps while keeping storage footprints tiny.",
+      "interactiveTip": "Adjust the terrain seed slider on this page to generate a fresh procedural map layout."
+    },
+    {
+      "title": "Resetting Focus Between Matches",
+      "tag": "Wellness",
+      "difficulty": "Intro",
+      "summary": "Concentrating on fast-moving screens naturally lowers blink frequency, which can contribute to temporary eye fatigue during extended play. Following the 20-20-20 guideline—looking 20 feet away for 20 seconds every 20 minutes—helps eye muscles relax.",
+      "interactiveTip": "Turn on the optional session timer to get a gentle break reminder after a round."
     }
   ],
   "quiz": [
     {
-      "question": "What visual artifact does synchronizing frame rate with monitor refresh rate primarily help prevent?",
+      "question": "What does the term 'coyote time' refer to in platformer game design?",
       "options": [
-        "Screen tearing",
-        "Controller drift",
-        "Audio clipping",
-        "Shader compilation"
+        "A brief grace period allowing a jump after stepping off a ledge",
+        "Extra invincibility time granted right after taking damage",
+        "A bonus countdown triggered when a boss enters its final phase",
+        "Delayed camera panning that follows fast-moving projectiles"
       ],
       "answerIndex": 0,
-      "explanation": "Aligning frame delivery with the display's refresh cycle stops parts of two different frames from showing at once."
+      "explanation": "Named after classic cartoon physics, coyote time makes jumping feel more forgiving and responsive near platform edges."
     },
     {
-      "question": "In 2D platformer design, what is 'coyote time'?",
+      "question": "Which algorithm is most widely used by game AI to find the shortest path across a map grid?",
       "options": [
-        "Bonus points earned for midair combos",
-        "A short grace window to jump after leaving a ledge",
-        "Invulnerability frames right after taking damage",
-        "A countdown timer that speeds up background music"
+        "Bubble Sort",
+        "A* (A-star)",
+        "Huffman Coding",
+        "Binary Search"
       ],
       "answerIndex": 1,
-      "explanation": "Coyote time lets players execute a jump briefly after walking off a platform so inputs feel fairer and more responsive."
+      "explanation": "A* balances actual travel cost with a heuristic estimate to locate optimal routes around obstacles efficiently."
     },
     {
-      "question": "How does rollback netcode handle a delayed input packet from a remote player?",
+      "question": "What does a gaming monitor's refresh rate, measured in Hertz (Hz), indicate?",
       "options": [
-        "It disconnects the slower connection automatically",
-        "It freezes both players until packets align",
-        "It predicts the move and resimulates if the prediction was wrong",
-        "It permanently caps the match at 15 FPS"
+        "The total number of pixels arranged across the screen",
+        "The maximum brightness level supported in HDR mode",
+        "How many times per second the display updates its image",
+        "The strength of the audio signal sent through HDMI"
       ],
       "answerIndex": 2,
-      "explanation": "Rollback netcode preserves responsive local play by predicting inputs and correcting mispredictions almost instantly."
+      "explanation": "A higher refresh rate allows the screen to redraw frames more frequently each second, resulting in clearer motion."
     }
   ],
   "category": "gaming",
-  "updatedAt": "2027-01-01T20:28:36.219Z"
+  "updatedAt": "2027-01-02T00:35:23.290Z"
 }
